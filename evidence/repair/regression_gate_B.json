@@ -1,0 +1,166 @@
+{
+  "status": "PASS",
+  "profile": "B",
+  "src": "/root/k90u_repair_work",
+  "out": "/root/k90u_repair_nosig_out",
+  "pinned_upstream": "0908354dac1b8a65a215da1ca0c9c78dcd83014f",
+  "passed": 31,
+  "total": 31,
+  "checks": [
+    {
+      "name": "pinned_source:mm/zsmalloc.c",
+      "ok": true,
+      "detail": "74883e8a7a9d5aa487709cc4f642121d584d75fd728975cb006f5c56c07d5ee4"
+    },
+    {
+      "name": "pinned_source:mm/memcomp_zsmalloc.c",
+      "ok": true,
+      "detail": "7cad7272d2bb9e48c2a7a3ccb5c362f3ba826e7958f960ea794b6e4b49900438"
+    },
+    {
+      "name": "pinned_source:include/linux/memcomp_zsmalloc.h",
+      "ok": true,
+      "detail": "cb7a259973b5c650c164d98c0c93385214e85b5829102c5f6b722e7647484017"
+    },
+    {
+      "name": "pinned_source:mm/memcomp.c",
+      "ok": true,
+      "detail": "894bb05dfee25c99ad92a37dd0d5d63b3f5098c007bea0d52504f6368210c60e"
+    },
+    {
+      "name": "pinned_source:mm/Kconfig",
+      "ok": true,
+      "detail": "9d73dbdcb7417d7598dfc43103364406bf73eaa92cc19909730a9d78685d7ef5"
+    },
+    {
+      "name": "pinned_source:mm/Makefile",
+      "ok": true,
+      "detail": "29fc5ee374a260b15d08128eb41a80800b0bf0f15da1c3c938b9ab52e49cc1bc"
+    },
+    {
+      "name": "public_zsmalloc_matches_failed_candidate_input",
+      "ok": true,
+      "detail": "public source is the pinned overlay copy, not upstream in-place mutation"
+    },
+    {
+      "name": "official_toolchain",
+      "ok": true,
+      "detail": "Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5)"
+    },
+    {
+      "name": "public_source_exports_exact11",
+      "ok": true,
+      "detail": "zs_lookup_class_index,zs_get_total_pages,zs_map_object,zs_unmap_object,zs_huge_class_size,zs_malloc,zs_free,zs_compact,zs_pool_stats,zs_create_pool,zs_destroy_pool"
+    },
+    {
+      "name": "private_source_no_exports",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "private_source_dynamic_hotplug",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "private_source_no_zpool_driver_registration",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "private_alias_scope",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "public_zsmalloc_still_built_as_module",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "private_object_defines_exact12",
+      "ok": true,
+      "detail": "defined=12"
+    },
+    {
+      "name": "private_object_no_global_data_leak",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "private_object_no_public_zs_dependencies",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "private_object_no_ksymtab_sections",
+      "ok": true,
+      "detail": "matched_sections=0"
+    },
+    {
+      "name": "memcomp_object_no_public_zs_dependencies",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "memcomp_links_only_expected_private_symbols",
+      "ok": true,
+      "detail": "memcomp_priv_zs_compact,memcomp_priv_zs_create_pool,memcomp_priv_zs_destroy_pool,memcomp_priv_zs_free,memcomp_priv_zs_get_total_pages,memcomp_priv_zs_huge_class_size,memcomp_priv_zs_malloc,memcomp_priv_zs_map_object,memcomp_priv_zs_obj_write,memcomp_priv_zs_unmap_object"
+    },
+    {
+      "name": "kmi_exact_baseline:Module.symvers",
+      "ok": true,
+      "detail": "bc9f9f908599bf963c06dc65e819c42a498c4d498c416d8cf46c539416fe54b7"
+    },
+    {
+      "name": "kmi_exact_baseline:vmlinux.symvers",
+      "ok": true,
+      "detail": "be9927b0fc6233710a0528ba479811b78ffdbb27c1b0878f2450dc6730c64622"
+    },
+    {
+      "name": "symvers_public_zs_owner_is_module_only",
+      "ok": true,
+      "detail": "zs_lookup_class_index->mm/zsmalloc,zs_get_total_pages->mm/zsmalloc,zs_map_object->mm/zsmalloc,zs_unmap_object->mm/zsmalloc,zs_huge_class_size->mm/zsmalloc,zs_malloc->mm/zsmalloc,zs_free->mm/zsmalloc,zs_compact->mm/zsmalloc,zs_pool_stats->mm/zsmalloc,zs_create_pool->mm/zsmalloc,zs_destroy_pool->mm/zsmalloc"
+    },
+    {
+      "name": "symvers_no_private_or_extra_public_zs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "vmlinux_symvers_no_duplicate_zs_api",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "whitelist_exact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "config_delta_allowlist",
+      "ok": true,
+      "detail": "{\"CONFIG_MEMCOMP\": [\"<absent>\", \"y\"], \"CONFIG_MEMCOMP_DEBUG_STATS\": [\"<absent>\", \"unset\"], \"CONFIG_MEMCOMP_DEFAULT_COMPRESSOR\": [\"<absent>\", \"\\\"zstd\\\"\"], \"CONFIG_MEMCOMP_PROACTIVE_CONTROLLER\": [\"<absent>\", \"unset\"], \"CONFIG_MODULE_SIG_PROTECT\": [\"y\", \"unset\"]}"
+    },
+    {
+      "name": "config_required_values",
+      "ok": true,
+      "detail": "{}"
+    },
+    {
+      "name": "build_log_no_diagnostics",
+      "ok": true,
+      "detail": "lines=180 bad=0"
+    },
+    {
+      "name": "vendor431_audit_counts",
+      "ok": true,
+      "detail": "{}"
+    },
+    {
+      "name": "only_expected_nine_helpers_absent_from_vmlinux",
+      "ok": true,
+      "detail": "arc4_crypt,arc4_setkey,rfkill_alloc,rfkill_blocked,rfkill_destroy,rfkill_register,rfkill_resume_polling,rfkill_set_hw_state_reason,rfkill_unregister"
+    }
+  ]
+}

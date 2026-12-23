@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "purpose": "Pinned inputs for the MEMCOMP private-allocator maintenance gate. A change to any pinned source digest requires explicit regeneration and revalidation, not a silent gate refresh.",
+  "upstream": {
+    "project": "Android common kernel for Redmi K90 Ultra warsaw",
+    "commit": "0908354dac1b8a65a215da1ca0c9c78dcd83014f",
+    "archive_sha256": "FB948683955D106FE9535185F53F9E3CD46532433C7A8ABDBA5CA1C427F9DDE4",
+    "makefile_version": "6.6.118"
+  },
+  "toolchain": {
+    "clang": "Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0",
+    "clang_sha256": "dc739fc44bb889146bd47732912cad457200af7de7c2fb5a7509b7a9974d6d67",
+    "lld_sha256": "27fdf99341929eab1f615a3172169b8dadd117b76a05b0abfa0a21873d1626a0"
+  },
+  "sources": {
+    "mm/zsmalloc.c": "74883e8a7a9d5aa487709cc4f642121d584d75fd728975cb006f5c56c07d5ee4",
+    "mm/memcomp_zsmalloc.c": "7cad7272d2bb9e48c2a7a3ccb5c362f3ba826e7958f960ea794b6e4b49900438",
+    "include/linux/memcomp_zsmalloc.h": "cb7a259973b5c650c164d98c0c93385214e85b5829102c5f6b722e7647484017",
+    "mm/memcomp.c": "894bb05dfee25c99ad92a37dd0d5d63b3f5098c007bea0d52504f6368210c60e",
+    "mm/Kconfig": "9d73dbdcb7417d7598dfc43103364406bf73eaa92cc19909730a9d78685d7ef5",
+    "mm/Makefile": "29fc5ee374a260b15d08128eb41a80800b0bf0f15da1c3c938b9ab52e49cc1bc"
+  },
+  "kmi": {
+    "baseline_Module.symvers_sha256": "bc9f9f908599bf963c06dc65e819c42a498c4d498c416d8cf46c539416fe54b7",
+    "baseline_vmlinux.symvers_sha256": "be9927b0fc6233710a0528ba479811b78ffdbb27c1b0878f2450dc6730c64622",
+    "abi_symbollist_sha256": "9c37a73f2ce5e1cfb03502563be97ac25ce9d7e055343bee5a6178a107e04edd"
+  },
+  "public_zsmalloc_api": [
+    "zs_lookup_class_index", "zs_get_total_pages", "zs_map_object", "zs_unmap_object",
+    "zs_huge_class_size", "zs_malloc", "zs_free", "zs_compact", "zs_pool_stats",
+    "zs_create_pool", "zs_destroy_pool"
+  ],
+  "private_zsmalloc_api": [
+    "memcomp_priv_zs_lookup_class_index", "memcomp_priv_zs_get_total_pages",
+    "memcomp_priv_zs_map_object", "memcomp_priv_zs_unmap_object",
+    "memcomp_priv_zs_huge_class_size", "memcomp_priv_zs_malloc", "memcomp_priv_zs_free",
+    "memcomp_priv_zs_compact", "memcomp_priv_zs_pool_stats", "memcomp_priv_zs_create_pool",
+    "memcomp_priv_zs_destroy_pool", "memcomp_priv_zs_obj_write"
+  ],
+  "memcomp_uses_private_symbols": [
+    "memcomp_priv_zs_compact", "memcomp_priv_zs_create_pool", "memcomp_priv_zs_destroy_pool",
+    "memcomp_priv_zs_free", "memcomp_priv_zs_get_total_pages", "memcomp_priv_zs_huge_class_size",
+    "memcomp_priv_zs_malloc", "memcomp_priv_zs_map_object", "memcomp_priv_zs_obj_write",
+    "memcomp_priv_zs_unmap_object"
+  ],
+  "maintenance_note": "Public mm/zsmalloc.c is the MEMCOMP overlay version: it retains the non-exported zs_obj_write helper in addition to upstream zsmalloc. The built-in private allocator is generated from that exact pinned source by apply_private_allocator_fix.py. Both module and private copy must be revisited together on any upstream zsmalloc update."
+}

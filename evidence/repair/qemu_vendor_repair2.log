@@ -1,0 +1,292 @@
+[    0.000000][    T0] Booting Linux on physical CPU 0x0000000000 [0x411fd070]
+[    0.000000][    T0] Linux version 6.6.118-4k (root@DESKTOP-1L488CI) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #4 SMP PREEMPT Wed Dec 23 13:12:16 CST 2026
+[    0.000000][    T0] KASLR enabled
+[    0.000000][    T0] random: crng init done
+[    0.000000][    T0] Machine model: linux,dummy-virt
+[    0.000000][    T0] stackdepot: disabled
+[    0.000000][    T0] KVM is not available. Ignoring kvm-arm.mode
+[    0.000000][    T0] earlycon: pl11 at MMIO 0x0000000009000000 (options '')
+[    0.000000][    T0] printk: bootconsole [pl11] enabled
+[    0.000000][    T0] Enabling dynamic shadow call stack
+[    0.000000][    T0] efi: UEFI not found.
+[    0.000000][    T0] Zone ranges:
+[    0.000000][    T0]   DMA32    [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000][    T0]   Normal   empty
+[    0.000000][    T0] Movable zone start for each node
+[    0.000000][    T0] NoSplit zone start for each node
+[    0.000000][    T0] NoMerge zone start for each node
+[    0.000000][    T0] Early memory node ranges
+[    0.000000][    T0]   node   0: [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000][    T0] Initmem setup node 0 [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000][    T0] cma: Reserved 16 MiB at 0x00000000bca00000 on node -1
+[    0.000000][    T0] psci: probing for conduit method from DT.
+[    0.000000][    T0] psci: PSCIv1.1 detected in firmware.
+[    0.000000][    T0] psci: Using standard PSCI v0.2 function IDs
+[    0.000000][    T0] psci: Trusted OS migration not required
+[    0.000000][    T0] psci: SMC Calling Convention v1.0
+[    0.000000][    T0] 'bootconfig' found on command line, but no bootconfig found
+[    0.000000][    T0] percpu: Embedded 31 pages/cpu s88296 r8192 d30488 u126976
+[    0.000000][    T0] Detected PIPT I-cache on CPU0
+[    0.000000][    T0] CPU features: SYS_ID_AA64MMFR1_EL1[11:8]: already set to 0
+[    0.000000][    T0] CPU features: detected: Spectre-v2
+[    0.000000][    T0] CPU features: detected: Spectre-v3a
+[    0.000000][    T0] CPU features: detected: Spectre-v4
+[    0.000000][    T0] CPU features: detected: Spectre-BHB
+[    0.000000][    T0] CPU features: kernel page table isolation forced ON by KASLR
+[    0.000000][    T0] CPU features: detected: Kernel page table isolation (KPTI)
+[    0.000000][    T0] CPU features: detected: ARM erratum 834220
+[    0.000000][    T0] CPU features: detected: ARM erratum 1742098
+[    0.000000][    T0] CPU features: detected: ARM erratum 832075
+[    0.000000][    T0] CPU features: detected: ARM errata 1165522, 1319367, or 1530923
+[    0.000000][    T0] alternatives: applying boot alternatives
+[    0.000000][    T0] Kernel command line: console=ttynull stack_depot_disable=on cgroup_disable=pressure kasan.stacktrace=off kvm-arm.mode=protected bootconfig ioremap_guard console=ttyAMA0 earlycon=pl011,0x9000000 rdinit=/init panic=1
+[    0.000000][    T0] cgroup: Disabling pressure control group feature
+[    0.000000][    T0] printk: log buffer data + meta data: 131072 + 458752 = 589824 bytes
+[    0.000000][    T0] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    0.000000][    T0] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.000000][    T0] Built 1 zonelists, mobility grouping on.  Total pages: 516096
+[    0.000000][    T0] mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+[    0.000000][    T0] software IO TLB: SWIOTLB bounce buffer size adjusted to 2MB
+[    0.000000][    T0] software IO TLB: area num 2.
+[    0.000000][    T0] software IO TLB: mapped [mem 0x00000000bc600000-0x00000000bc800000] (2MB)
+[    0.000000][    T0] Memory: 1998816K/2097152K available (17088K kernel code, 2086K rwdata, 12080K rodata, 4224K init, 677K bss, 81952K reserved, 16384K cma-reserved)
+[    0.000000][    T0] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+[    0.000000][    T0] trace event string verifier disabled
+[    0.000000][    T0] rcu: Preemptible hierarchical RCU implementation.
+[    0.000000][    T0] rcu: 	RCU event tracing is enabled.
+[    0.000000][    T0] rcu: 	RCU restricting CPUs from NR_CPUS=32 to nr_cpu_ids=2.
+[    0.000000][    T0] rcu: 	RCU priority boosting: priority 1 delay 500 ms.
+[    0.000000][    T0] 	Trampoline variant of Tasks RCU enabled.
+[    0.000000][    T0] 	Tracing variant of Tasks RCU enabled.
+[    0.000000][    T0] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000][    T0] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+[    0.000000][    T0] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000][    T0] Root IRQ handler: gic_handle_irq
+[    0.000000][    T0] GICv2m: range[mem 0x08020000-0x08020fff], SPI[80:143]
+[    0.000000][    T0] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000][    T0] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000][    T0] clocksource: arch_sys_counter: mask: 0x1ffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000093][    T0] sched_clock: 57 bits at 63MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.023836][    T0] kfence: initialized - using 524288 bytes for 63 objects at 0x(____ptrval____)-0x(____ptrval____)
+[    0.055541][    T0] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=250000)
+[    0.083243][    T0] pid_max: default: 32768 minimum: 301
+[    0.098322][    T0] LSM: initializing lsm=capability,selinux,bpf,integrity
+[    0.117188][    T0] SELinux:  Initializing.
+[    0.128579][    T0] LSM support for eBPF active
+[    0.141100][    T0] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.160516][    T0] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.206765][    T1] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[    0.233707][    T1] RCU Tasks: Setting shift to 1 and lim to 1 rcu_task_cb_adjust=1.
+[    0.252963][    T1] RCU Tasks Trace: Setting shift to 1 and lim to 1 rcu_task_cb_adjust=1.
+[    0.276376][    T1] rcu: Hierarchical SRCU implementation.
+[    0.286574][    T1] rcu: 	Max phase no-delay instances is 1000.
+[    0.307478][    T1] dyndbg: Ignore empty _ddebug table in a CONFIG_DYNAMIC_DEBUG_CORE build
+[    0.329680][    T1] EFI services will not be available.
+[    0.343975][    T1] smp: Bringing up secondary CPUs ...
+[    0.358023][    T0] Detected PIPT I-cache on CPU1
+[    0.358986][    T0] CPU1: Booted secondary processor 0x0000000001 [0x411fd070]
+[    0.361977][    T1] smp: Brought up 1 node, 2 CPUs
+[    0.410182][    T1] SMP: Total of 2 processors activated.
+[    0.422596][    T1] CPU features: detected: 32-bit EL0 Support
+[    0.434235][    T1] CPU features: detected: 32-bit EL1 Support
+[    0.450340][    T1] CPU features: detected: CRC32 instructions
+[    0.468483][    T1] CPU features: emulated: Privileged Access Never (PAN) using TTBR0_EL1 switching
+[    0.492594][    T1] CPU: All CPU(s) started at EL1
+[    0.504653][    T1] alternatives: applying system-wide alternatives
+[    0.542641][    T1] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.572020][    T1] futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.591967][    T1] pinctrl core: initialized pinctrl subsystem
+[    0.618228][    T1] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.643995][    T1] DMA: preallocated 256 KiB GFP_KERNEL pool for atomic allocations
+[    0.667831][    T1] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.691110][    T1] audit: initializing netlink subsys (disabled)
+[    0.707633][   T30] audit: type=2000 audit(0.200:1): state=initialized audit_enabled=0 res=1
+[    0.733819][    T1] thermal_sys: Registered thermal governor 'bang_bang'
+[    0.733926][    T1] thermal_sys: Registered thermal governor 'step_wise'
+[    0.753924][    T1] thermal_sys: Registered thermal governor 'user_space'
+[    0.771567][    T1] thermal_sys: Registered thermal governor 'power_allocator'
+[    0.790796][    T1] cpuidle: using governor menu
+[    0.819059][    T1] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.840730][    T1] ASID allocator initialised with 32768 entries
+[    0.860093][    T1] Serial: AMBA PL011 UART driver
+[    0.894304][    T1] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 13, base_baud = 0) is a PL011 rev1
+[    0.919844][    T1] printk: console [ttyAMA0] enabled
+[    0.919844][    T1] printk: console [ttyAMA0] enabled
+[    0.943761][    T1] printk: bootconsole [pl11] disabled
+[    0.943761][    T1] printk: bootconsole [pl11] disabled
+[    0.972661][    T1] Modules: 23680 pages in range for non-PLT usage
+[    0.972691][    T1] Modules: 515200 pages in range for PLT usage
+[    0.995335][    T1] iommu: Default domain type: Translated
+[    1.023387][    T1] iommu: DMA domain TLB invalidation policy: strict mode
+[    1.045617][    T1] SCSI subsystem initialized
+[    1.058975][    T1] usbcore: registered new interface driver usbfs
+[    1.077033][    T1] usbcore: registered new interface driver hub
+[    1.094127][    T1] usbcore: registered new device driver usb
+[    1.110771][    T1] mc: Linux media interface: v0.10
+[    1.124533][    T1] videodev: Linux video capture interface: v2.00
+[    1.141663][    T1] EDAC MC: Ver: 3.0.0
+[    1.154067][    T1] scmi_core: SCMI protocol bus registered
+[    1.171448][    T1] Advanced Linux Sound Architecture Driver Initialized.
+[    1.198016][    T1] clocksource: Switched to clocksource arch_sys_counter
+[    1.219713][    T1] VFS: Disk quotas dquot_6.6.0
+[    1.232371][    T1] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    1.258928][    T1] NET: Registered PF_INET protocol family
+[    1.276027][    T1] IP idents hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    1.302393][    T1] tcp_listen_portaddr_hash hash table entries: 1024 (order: 2, 16384 bytes, linear)
+[    1.325118][    T1] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    1.346034][    T1] TCP established hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    1.367695][    T1] TCP bind hash table entries: 16384 (order: 7, 524288 bytes, linear)
+[    1.387426][    T1] TCP: Hash tables configured (established 16384 bind 16384)
+[    1.404091][    T1] UDP hash table entries: 1024 (order: 3, 32768 bytes, linear)
+[    1.419107][    T1] UDP-Lite hash table entries: 1024 (order: 3, 32768 bytes, linear)
+[    1.434673][    T1] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    1.449062][    T1] NET: Registered PF_XDP protocol family
+[    1.460175][    T1] PCI: CLS 0 bytes, default 64
+[    1.474537][    T1] kvm [1]: HYP mode not available
+[    1.485963][   T11] Trying to unpack rootfs image as initramfs...
+[    1.502777][    T1] Initialise system trusted keyrings
+[    1.515551][    T1] workingset: timestamp_bits=46 max_order=19 bucket_order=0
+[    1.534912][    T1] fuse: init (API version 7.39)
+[    1.581257][    T1] Key type asymmetric registered
+[    1.588145][   T11] Freeing initrd memory: 1628K
+[    1.604698][    T1] Asymmetric key parser 'x509' registered
+[    1.618164][    T1] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 241)
+[    1.635414][    T1] io scheduler mq-deadline registered
+[    1.649167][    T1] io scheduler kyber registered
+[    1.660701][    T1] io scheduler bfq registered
+[    1.673541][    T1] pl061_gpio 9030000.pl061: PL061 GPIO chip registered
+[    1.688451][    T1] pci-host-generic 4010000000.pcie: host bridge /pcie@10000000 ranges:
+[    1.705181][    T1] pci-host-generic 4010000000.pcie:       IO 0x003eff0000..0x003effffff -> 0x0000000000
+[    1.723664][    T1] pci-host-generic 4010000000.pcie:      MEM 0x0010000000..0x003efeffff -> 0x0010000000
+[    1.744924][    T1] pci-host-generic 4010000000.pcie:      MEM 0x8000000000..0xffffffffff -> 0x8000000000
+[    1.764315][    T1] pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+[    1.782932][    T1] pci-host-generic 4010000000.pcie: ECAM at [mem 0x4010000000-0x401fffffff] for [bus 00-ff]
+[    1.804997][    T1] pci-host-generic 4010000000.pcie: PCI host bridge to bus 0000:00
+[    1.821451][    T1] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    1.833216][    T1] pci_bus 0000:00: root bus resource [io  0x0000-0xffff]
+[    1.847784][    T1] pci_bus 0000:00: root bus resource [mem 0x10000000-0x3efeffff]
+[    1.864426][    T1] pci_bus 0000:00: root bus resource [mem 0x8000000000-0xffffffffff]
+[    1.882634][    T1] pci 0000:00:00.0: [1b36:0008] type 00 class 0x060000
+[    1.900182][    T1] pci 0000:00:01.0: [1af4:1000] type 00 class 0x020000
+[    1.913062][    T1] pci 0000:00:01.0: reg 0x10: [io  0x0000-0x001f]
+[    1.924438][    T1] pci 0000:00:01.0: reg 0x14: [mem 0x00000000-0x00000fff]
+[    1.939648][    T1] pci 0000:00:01.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit pref]
+[    1.954982][    T1] pci 0000:00:01.0: reg 0x30: [mem 0x00000000-0x0007ffff pref]
+[    1.972833][    T1] pci 0000:00:01.0: BAR 6: assigned [mem 0x10000000-0x1007ffff pref]
+[    1.988621][    T1] pci 0000:00:01.0: BAR 4: assigned [mem 0x8000000000-0x8000003fff 64bit pref]
+[    2.005630][    T1] pci 0000:00:01.0: BAR 1: assigned [mem 0x10080000-0x10080fff]
+[    2.021113][    T1] pci 0000:00:01.0: BAR 0: assigned [io  0x1000-0x101f]
+[    2.035153][    T1] pci_bus 0000:00: resource 4 [io  0x0000-0xffff]
+[    2.048155][    T1] pci_bus 0000:00: resource 5 [mem 0x10000000-0x3efeffff]
+[    2.061338][    T1] pci_bus 0000:00: resource 6 [mem 0x8000000000-0xffffffffff]
+[    2.080606][    T1] printk: console [ttynull0] enabled
+[    2.115513][    T1] brd: module loaded
+[    2.142461][    T1] loop: module loaded
+[    2.158595][    T1] wireguard: WireGuard 1.0.0 loaded. See www.wireguard.com for information.
+[    2.177022][    T1] wireguard: Copyright (C) 2015-2019 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.
+[    2.205872][    T1] tun: Universal TUN/TAP device driver, 1.6
+[    2.221990][    T1] usbcore: registered new interface driver uas
+[    2.236130][    T1] usbcore: registered new interface driver usb-storage
+[    2.252141][    T1] usbcore: registered new interface driver xpad
+[    2.268497][    T1] rtc-pl031 9010000.pl031: registered as rtc0
+[    2.282960][    T1] rtc-pl031 9010000.pl031: setting system clock to 2026-12-23T05:13:37 UTC (1798002817)
+[    2.305070][    T1] gspca_main: v2.14.0 registered
+[    2.316217][    T1] usbcore: registered new interface driver uvcvideo
+[    2.330782][    T1] device-mapper: uevent: version 1.0.3
+[    2.341743][    T1] device-mapper: ioctl: 4.48.0-ioctl (2023-03-01) initialised: dm-devel@redhat.com
+[    2.361590][    T1] sdhci: Secure Digital Host Controller Interface driver
+[    2.375975][    T1] sdhci: Copyright(c) Pierre Ossman
+[    2.386237][    T1] sdhci-pltfm: SDHCI platform and OF driver helper
+[    2.401092][    T1] hid: raw HID events driver (C) Jiri Kosina
+[    2.416995][    T1] usbcore: registered new interface driver usbhid
+[    2.428955][    T1] usbhid: USB HID core driver
+[    2.438822][    T1] ashmem: initialized
+[    2.449044][    T1] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    2.468338][    T1] gnss: GNSS driver registered with major 506
+[    2.479664][    T7] watchdog: Delayed init of the lockup detector failed: -19
+[    2.495408][    T7] watchdog: Hard watchdog permanently disabled
+[    2.510510][    T1] usbcore: registered new interface driver snd-usb-audio
+[    2.528469][    T1] GACT probability NOT on
+[    2.536873][    T1] Mirror/redirect action on
+[    2.545689][    T1] netem: version 1.3
+[    2.553969][    T1] u32 classifier
+[    2.562104][    T1]     input device check on
+[    2.570027][    T1]     Actions configured
+[    2.629180][    T1] xt_time: kernel timezone is -0000
+[    2.639403][    T1] ipip: IPv4 and MPLS over IPv4 tunneling driver
+[    2.654101][    T1] gre: GRE over IPv4 demultiplexor driver
+[    2.664846][    T1] ip_gre: GRE over IPv4 tunneling driver
+[    2.679259][    T1] IPv4 over IPsec tunneling driver
+[    2.692777][    T1] Initializing XFRM netlink socket
+[    2.703033][    T1] IPsec XFRM device driver
+[    2.712244][    T1] NET: Registered PF_INET6 protocol family
+[    2.731491][    T1] Segment Routing with IPv6
+[    2.740646][    T1] In-situ OAM (IOAM) with IPv6
+[    2.750759][    T1] mip6: Mobile IPv6
+[    2.759554][    T1] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    2.774167][    T1] ip6_gre: GRE over IPv6 tunneling driver
+[    2.788484][    T1] NET: Registered PF_PACKET protocol family
+[    2.802598][    T1] NET: Registered PF_KEY protocol family
+[    2.815022][    T1] NET: Registered PF_VSOCK protocol family
+[    2.841747][    T1] registered taskstats version 1
+[    2.854335][    T1] Loading compiled-in X.509 certificates
+[    2.878689][    T1] Loaded X.509 cert 'Build time autogenerated kernel key: 2dcedfc1000cd59dcf70ee83b0b1d71d29b7890e'
+[    2.915235][    T1] memcomp: using zstd
+[    2.945429][    T1] page_owner is disabled
+[    2.956927][    T1] Key type .fscrypt registered
+[    2.968959][    T1] Key type fscrypt-provisioning registered
+[    2.990686][    T1] input: gpio-keys as /devices/platform/gpio-keys/input/input0
+[    3.015463][    T1] clk: Disabling unused clocks
+[    3.027377][    T1] ALSA device list:
+[    3.037180][    T1]   No soundcards found.
+[    3.049424][    T1] uart-pl011 9000000.pl011: no DMA platform data
+[    3.102604][    T1] Freeing unused kernel memory: 4224K
+[    3.115437][    T1] Run /init as init process
+CLEAN_INIT START pid=1
+CLEAN_INIT MOUNTS proc=0 sysfs=0 tmpfs_dev=0
+[    3.184115][    T1] zsmalloc: module verification failed: signature and/or required key missing - tainting kernel
+[    3.213894][    T1] Kernel module BTF mismatch detected, BTF debug info may be unavailable for some modules
+CLEAN_INIT LOAD /vendor/zsmalloc.ko rc=0 errno=0 (Success)
+CLEAN_INIT MODULES_AFTER /vendor/zsmalloc.ko
+zsmalloc 45056 0 - Live 0xffffffe467aae000 (E)
+[    3.281068][    T1] zram: Added device: zram0
+CLEAN_INIT LOAD /vendor/zram.ko rc=0 errno=0 (Success)
+CLEAN_INIT MODULES_AFTER /vendor/zram.ko
+zram 49152 0 - Live 0xffffffe467abd000 (E)
+zsmalloc 45056 1 zram, Live 0xffffffe467aae000 (E)
+CLEAN_INIT ZRAM node major=253 minor=0
+[    3.352955][    T1] zram0: detected capacity change from 0 to 524288
+CLEAN_INIT ZRAM_SMOKE bytes=4096 read_back=PASS
+CLEAN_INIT LOAD /gki/rfkill.ko rc=0 errno=0 (Success)
+CLEAN_INIT MODULES_AFTER /gki/rfkill.ko
+rfkill 36864 0 - Live 0xffffffe467acd000 (E)
+zram 49152 0 - Live 0xffffffe467abd000 (E)
+zsmalloc 45056 1 zram, Live 0xffffffe467aae000 (E)
+CLEAN_INIT LOAD /gki/libarc4.ko rc=0 errno=0 (Success)
+CLEAN_INIT MODULES_AFTER /gki/libarc4.ko
+libarc4 16384 0 - Live 0xffffffe467ad9000 (E)
+rfkill 36864 0 - Live 0xffffffe467acd000 (E)
+zram 49152 0 - Live 0xffffffe467abd000 (E)
+zsmalloc 45056 1 zram, Live 0xffffffe467aae000 (E)
+[    3.535771][    T1] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[    3.557345][    T1] Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[    3.572698][    T1] Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[    3.594496][   T43] platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+[    3.618472][   T43] cfg80211: failed to load regulatory.db
+CLEAN_INIT LOAD /vendor/cfg80211.ko rc=0 errno=0 (Success)
+CLEAN_INIT MODULES_AFTER /vendor/cfg80211.ko
+cfg80211 1351680 0 - Live 0xffffffe467ae0000 (E)
+libarc4 16384 0 - Live 0xffffffe467ad9000 (E)
+rfkill 36864 1 cfg80211, Live 0xffffffe467acd000 (E)
+zram 49152 0 - Live 0xffffffe467abd000 (E)
+zsmalloc 45056 1 zram, Live 0xffffffe467aae000 (E)
+CLEAN_INIT LOAD /vendor/mac80211.ko rc=0 errno=0 (Success)
+CLEAN_INIT MODULES_AFTER /vendor/mac80211.ko
+mac80211 1273856 0 - Live 0xffffffe467c2e000 (E)
+cfg80211 1351680 1 mac80211, Live 0xffffffe467ae0000 (E)
+libarc4 16384 1 mac80211, Live 0xffffffe467ad9000 (E)
+rfkill 36864 1 cfg80211, Live 0xffffffe467acd000 (E)
+zram 49152 0 - Live 0xffffffe467abd000 (E)
+zsmalloc 45056 1 zram, Live 0xffffffe467aae000 (E)
+CLEAN_INIT SUMMARY failures=0 vendor_modules_loaded=PASS zram_io=PASS wireless_chain=PASS
+[    4.844476][    T1] reboot: Power down

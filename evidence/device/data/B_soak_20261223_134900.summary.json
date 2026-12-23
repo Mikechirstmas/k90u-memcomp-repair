@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "summaries": [
+    {
+      "file": "E:\\test\\k90u_revalidation\\device_validation\\data\\B_soak_20261223_134900.csv",
+      "rows": 14,
+      "live_rows": 0,
+      "offline_rows": 14,
+      "first_row_time": "2026-12-23T13:49:00+08:00",
+      "last_row_time": "2026-12-23T13:51:11+08:00",
+      "note": "No observations while connected; offline rows contain no memory measurements."
+    }
+  ]
+}

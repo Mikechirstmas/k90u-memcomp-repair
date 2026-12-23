@@ -1,0 +1,682 @@
+{
+  "schema": 1,
+  "summaries": [
+    {
+      "file": "E:\\test\\k90u_revalidation\\device_validation\\data\\B_soak_20261223_140931.csv",
+      "rows": 10,
+      "live_rows": 10,
+      "offline_rows": 0,
+      "first_row_time": "2026-12-23T14:09:31+08:00",
+      "last_row_time": "2026-12-23T14:11:10+08:00",
+      "first_live_time": "2026-12-23T14:09:31+08:00",
+      "last_live_time": "2026-12-23T14:11:10+08:00",
+      "kernels": [
+        "6.6.118-4k"
+      ],
+      "compressor": [
+        "zstd"
+      ],
+      "exec_mode": [
+        "page"
+      ],
+      "metrics": {
+        "uptime_s": {
+          "n": 10,
+          "min": 1277.44,
+          "max": 1376.09,
+          "mean": 1327.385,
+          "median": 1327.08,
+          "first": 1277.44,
+          "last": 1376.09
+        },
+        "load1": {
+          "n": 10,
+          "min": 14.39,
+          "max": 18.32,
+          "mean": 15.612,
+          "median": 14.965,
+          "first": 18.32,
+          "last": 14.7
+        },
+        "mem_total_kb": {
+          "n": 10,
+          "min": 15476688.0,
+          "max": 15476688.0,
+          "mean": 15476688.0,
+          "median": 15476688.0,
+          "first": 15476688.0,
+          "last": 15476688.0
+        },
+        "mem_free_kb": {
+          "n": 10,
+          "min": 229588.0,
+          "max": 2170092.0,
+          "mean": 1681127.6,
+          "median": 2081760.0,
+          "first": 2151436.0,
+          "last": 229588.0
+        },
+        "mem_available_kb": {
+          "n": 10,
+          "min": 7131160.0,
+          "max": 8663496.0,
+          "mean": 8288109.2,
+          "median": 8580590.0,
+          "first": 8637504.0,
+          "last": 7131160.0
+        },
+        "swap_total_kb": {
+          "n": 10,
+          "min": 16777212.0,
+          "max": 16777212.0,
+          "mean": 16777212.0,
+          "median": 16777212.0,
+          "first": 16777212.0,
+          "last": 16777212.0
+        },
+        "swap_free_kb": {
+          "n": 10,
+          "min": 16771580.0,
+          "max": 16771836.0,
+          "mean": 16771733.6,
+          "median": 16771836.0,
+          "first": 16771836.0,
+          "last": 16771580.0
+        },
+        "swap_cached_kb": {
+          "n": 10,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "first": 0.0,
+          "last": 0.0
+        },
+        "sreclaimable_kb": {
+          "n": 10,
+          "min": 248652.0,
+          "max": 254328.0,
+          "mean": 249842.4,
+          "median": 248914.0,
+          "first": 248652.0,
+          "last": 254328.0
+        },
+        "shmem_kb": {
+          "n": 10,
+          "min": 38200.0,
+          "max": 231096.0,
+          "mean": 58033.6,
+          "median": 38230.0,
+          "first": 38200.0,
+          "last": 231096.0
+        },
+        "slab_kb": {
+          "n": 10,
+          "min": 815124.0,
+          "max": 823048.0,
+          "mean": 816638.0,
+          "median": 815388.0,
+          "first": 815148.0,
+          "last": 823048.0
+        },
+        "active_anon_kb": {
+          "n": 10,
+          "min": 1226676.0,
+          "max": 1517768.0,
+          "mean": 1300169.2,
+          "median": 1257222.0,
+          "first": 1257016.0,
+          "last": 1226676.0
+        },
+        "inactive_anon_kb": {
+          "n": 10,
+          "min": 1888116.0,
+          "max": 3400016.0,
+          "mean": 2224622.4,
+          "median": 1968888.0,
+          "first": 1923460.0,
+          "last": 3400016.0
+        },
+        "memcomp_raw_bytes": {
+          "n": 10,
+          "min": 1936326656.0,
+          "max": 1983733760.0,
+          "mean": 1971979878.4,
+          "median": 1981362176.0,
+          "first": 1983733760.0,
+          "last": 1950416896.0
+        },
+        "memcomp_compressed_bytes": {
+          "n": 10,
+          "min": 482683175.0,
+          "max": 493461517.0,
+          "mean": 490865566.3,
+          "median": 492948202.5,
+          "first": 493461517.0,
+          "last": 486838177.0
+        },
+        "memcomp_pool_bytes": {
+          "n": 10,
+          "min": 500789248.0,
+          "max": 577105920.0,
+          "mean": 569049497.6,
+          "median": 577091584.0,
+          "first": 577105920.0,
+          "last": 500789248.0
+        },
+        "zram_swap_size_kb": {
+          "n": 10,
+          "min": 16777212.0,
+          "max": 16777212.0,
+          "mean": 16777212.0,
+          "median": 16777212.0,
+          "first": 16777212.0,
+          "last": 16777212.0
+        },
+        "zram_swap_used_kb": {
+          "n": 10,
+          "min": 5376.0,
+          "max": 5632.0,
+          "mean": 5478.4,
+          "median": 5376.0,
+          "first": 5376.0,
+          "last": 5632.0
+        },
+        "battery_level": {
+          "n": 10,
+          "min": 92.0,
+          "max": 92.0,
+          "mean": 92.0,
+          "median": 92.0,
+          "first": 92.0,
+          "last": 92.0
+        },
+        "battery_status": {
+          "n": 10,
+          "min": 2.0,
+          "max": 2.0,
+          "mean": 2.0,
+          "median": 2.0,
+          "first": 2.0,
+          "last": 2.0
+        },
+        "battery_temp_decic": {
+          "n": 10,
+          "min": 419.0,
+          "max": 432.0,
+          "mean": 423.5,
+          "median": 419.5,
+          "first": 432.0,
+          "last": 419.0
+        },
+        "battery_voltage_mv": {
+          "n": 10,
+          "min": 4279.0,
+          "max": 4357.0,
+          "mean": 4340.2,
+          "median": 4356.0,
+          "first": 4279.0,
+          "last": 4357.0
+        },
+        "pgscan_kswapd": {
+          "n": 10,
+          "min": 6146121.0,
+          "max": 6188460.0,
+          "mean": 6150354.9,
+          "median": 6146121.0,
+          "first": 6146121.0,
+          "last": 6188460.0
+        },
+        "pgscan_direct": {
+          "n": 10,
+          "min": 1349152.0,
+          "max": 1378192.0,
+          "mean": 1354960.0,
+          "median": 1349152.0,
+          "first": 1349152.0,
+          "last": 1378192.0
+        },
+        "pgsteal_kswapd": {
+          "n": 10,
+          "min": 2783070.0,
+          "max": 2793696.0,
+          "mean": 2784132.6,
+          "median": 2783070.0,
+          "first": 2783070.0,
+          "last": 2793696.0
+        },
+        "pgsteal_direct": {
+          "n": 10,
+          "min": 1023152.0,
+          "max": 1045080.0,
+          "mean": 1027537.6,
+          "median": 1023152.0,
+          "first": 1023152.0,
+          "last": 1045080.0
+        },
+        "pgmajfault": {
+          "n": 10,
+          "min": 140663.0,
+          "max": 1161665.0,
+          "mean": 454454.5,
+          "median": 260372.5,
+          "first": 140663.0,
+          "last": 1161665.0
+        },
+        "oom_kill": {
+          "n": 10,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "first": 0.0,
+          "last": 0.0
+        },
+        "module_count": {
+          "n": 2,
+          "min": 606.0,
+          "max": 606.0,
+          "mean": 606.0,
+          "median": 606.0,
+          "first": 606.0,
+          "last": 606.0
+        }
+      },
+      "uptime_regressions": 0,
+      "shell_uid0_samples": 0,
+      "memcomp_peak_by_raw_stored": {
+        "time_local": "2026-12-23T14:09:31+08:00",
+        "raw_stored_bytes": 1983733760.0,
+        "compressed_bytes": 493461517.0,
+        "pool_bytes": 577105920.0,
+        "compressed_to_raw": 0.24875390385048446,
+        "pool_to_raw": 0.29091903945819825,
+        "saved_vs_raw_bytes_pool": 1406627840.0,
+        "nonzero_stored_samples": 10
+      },
+      "zram_mm_stat_lengths": [
+        9
+      ],
+      "zram_extremes": {
+        "orig_data_bytes": {
+          "min": 4419584,
+          "max": 5058560,
+          "first": 4419584,
+          "last": 5058560
+        },
+        "compr_data_bytes": {
+          "min": 4415562,
+          "max": 5054538,
+          "first": 4415562,
+          "last": 5054538
+        },
+        "mem_used_bytes": {
+          "min": 4427776,
+          "max": 5066752,
+          "first": 4427776,
+          "last": 5066752
+        },
+        "limit_bytes": {
+          "min": 0,
+          "max": 0,
+          "first": 0,
+          "last": 0
+        },
+        "max_used_bytes": {
+          "min": 4427776,
+          "max": 273125376,
+          "first": 4427776,
+          "last": 273125376
+        },
+        "same_pages": {
+          "min": 0,
+          "max": 0,
+          "first": 0,
+          "last": 0
+        },
+        "pages_compacted": {
+          "min": 0,
+          "max": 0,
+          "first": 0,
+          "last": 0
+        },
+        "huge_pages": {
+          "min": 1078,
+          "max": 1234,
+          "first": 1078,
+          "last": 1234
+        },
+        "huge_pages_since": {
+          "min": 1078,
+          "max": 332946,
+          "first": 1078,
+          "last": 332946
+        }
+      },
+      "zram_max_raw_snapshot": {
+        "raw_stored_bytes": 5058560,
+        "compr_data_bytes": 5054538,
+        "mem_used_bytes": 5066752,
+        "compressed_to_raw_if_coincident_maxima": 0.9992049120698381
+      }
+    },
+    {
+      "file": "E:\\test\\k90u_revalidation\\device_validation\\data\\stock_ref_20261223_141306.csv",
+      "rows": 18,
+      "live_rows": 18,
+      "offline_rows": 0,
+      "first_row_time": "2026-12-23T14:13:06+08:00",
+      "last_row_time": "2026-12-23T14:16:13+08:00",
+      "first_live_time": "2026-12-23T14:13:06+08:00",
+      "last_live_time": "2026-12-23T14:16:13+08:00",
+      "kernels": [
+        "6.6.118-android15-8-g0908354dac1b-ab16143355-4k"
+      ],
+      "compressor": [],
+      "exec_mode": [],
+      "metrics": {
+        "uptime_s": {
+          "n": 18,
+          "min": 17.41,
+          "max": 204.36,
+          "mean": 112.79444444444444,
+          "median": 113.355,
+          "first": 17.41,
+          "last": 204.36
+        },
+        "load1": {
+          "n": 18,
+          "min": 4.82,
+          "max": 19.83,
+          "mean": 15.398888888888889,
+          "median": 15.969999999999999,
+          "first": 4.82,
+          "last": 12.66
+        },
+        "mem_total_kb": {
+          "n": 18,
+          "min": 15476432.0,
+          "max": 15476432.0,
+          "mean": 15476432.0,
+          "median": 15476432.0,
+          "first": 15476432.0,
+          "last": 15476432.0
+        },
+        "mem_free_kb": {
+          "n": 18,
+          "min": 234264.0,
+          "max": 6487720.0,
+          "mean": 1201332.0,
+          "median": 995336.0,
+          "first": 6487720.0,
+          "last": 1004780.0
+        },
+        "mem_available_kb": {
+          "n": 18,
+          "min": 7188740.0,
+          "max": 11651948.0,
+          "mean": 8311432.444444444,
+          "median": 8220126.0,
+          "first": 11651948.0,
+          "last": 8422684.0
+        },
+        "swap_total_kb": {
+          "n": 18,
+          "min": 16777212.0,
+          "max": 16777212.0,
+          "mean": 16777212.0,
+          "median": 16777212.0,
+          "first": 16777212.0,
+          "last": 16777212.0
+        },
+        "swap_free_kb": {
+          "n": 18,
+          "min": 16283272.0,
+          "max": 16760060.0,
+          "mean": 16437101.777777778,
+          "median": 16384440.0,
+          "first": 16760060.0,
+          "last": 16388948.0
+        },
+        "swap_cached_kb": {
+          "n": 18,
+          "min": 0.0,
+          "max": 480.0,
+          "mean": 420.22222222222223,
+          "median": 476.0,
+          "first": 0.0,
+          "last": 480.0
+        },
+        "sreclaimable_kb": {
+          "n": 18,
+          "min": 203440.0,
+          "max": 250896.0,
+          "mean": 215398.66666666666,
+          "median": 209154.0,
+          "first": 203440.0,
+          "last": 250896.0
+        },
+        "shmem_kb": {
+          "n": 18,
+          "min": 63164.0,
+          "max": 87528.0,
+          "mean": 66002.66666666667,
+          "median": 63294.0,
+          "first": 83192.0,
+          "last": 63352.0
+        },
+        "slab_kb": {
+          "n": 18,
+          "min": 510692.0,
+          "max": 796660.0,
+          "mean": 751330.6666666666,
+          "median": 756238.0,
+          "first": 510692.0,
+          "last": 796660.0
+        },
+        "active_anon_kb": {
+          "n": 18,
+          "min": 222572.0,
+          "max": 613112.0,
+          "mean": 429400.0,
+          "median": 467234.0,
+          "first": 228300.0,
+          "last": 468240.0
+        },
+        "inactive_anon_kb": {
+          "n": 18,
+          "min": 1596576.0,
+          "max": 4647760.0,
+          "mean": 3692682.0,
+          "median": 3670650.0,
+          "first": 1596576.0,
+          "last": 3554156.0
+        },
+        "zram_swap_size_kb": {
+          "n": 18,
+          "min": 16777212.0,
+          "max": 16777212.0,
+          "mean": 16777212.0,
+          "median": 16777212.0,
+          "first": 16777212.0,
+          "last": 16777212.0
+        },
+        "zram_swap_used_kb": {
+          "n": 18,
+          "min": 17152.0,
+          "max": 452160.0,
+          "mean": 337789.1111111111,
+          "median": 392772.0,
+          "first": 17152.0,
+          "last": 388264.0
+        },
+        "battery_level": {
+          "n": 18,
+          "min": 92.0,
+          "max": 92.0,
+          "mean": 92.0,
+          "median": 92.0,
+          "first": 92.0,
+          "last": 92.0
+        },
+        "battery_status": {
+          "n": 18,
+          "min": 2.0,
+          "max": 2.0,
+          "mean": 2.0,
+          "median": 2.0,
+          "first": 2.0,
+          "last": 2.0
+        },
+        "battery_temp_decic": {
+          "n": 18,
+          "min": 398.0,
+          "max": 418.0,
+          "mean": 409.05555555555554,
+          "median": 409.0,
+          "first": 402.0,
+          "last": 398.0
+        },
+        "battery_voltage_mv": {
+          "n": 18,
+          "min": 4282.0,
+          "max": 4368.0,
+          "mean": 4333.333333333333,
+          "median": 4345.0,
+          "first": 4282.0,
+          "last": 4368.0
+        },
+        "pgscan_kswapd": {
+          "n": 18,
+          "min": 0.0,
+          "max": 1902800.0,
+          "mean": 1661670.6666666667,
+          "median": 1902800.0,
+          "first": 0.0,
+          "last": 1902800.0
+        },
+        "pgscan_direct": {
+          "n": 18,
+          "min": 0.0,
+          "max": 619277.0,
+          "mean": 530061.9444444445,
+          "median": 619277.0,
+          "first": 0.0,
+          "last": 619277.0
+        },
+        "pgsteal_kswapd": {
+          "n": 18,
+          "min": 0.0,
+          "max": 611096.0,
+          "mean": 528451.6666666666,
+          "median": 611096.0,
+          "first": 0.0,
+          "last": 611096.0
+        },
+        "pgsteal_direct": {
+          "n": 18,
+          "min": 0.0,
+          "max": 485402.0,
+          "mean": 414604.94444444444,
+          "median": 485402.0,
+          "first": 0.0,
+          "last": 485402.0
+        },
+        "pgmajfault": {
+          "n": 18,
+          "min": 7229.0,
+          "max": 1372380.0,
+          "mean": 802650.3333333334,
+          "median": 1337435.5,
+          "first": 7229.0,
+          "last": 1372380.0
+        },
+        "oom_kill": {
+          "n": 18,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "first": 0.0,
+          "last": 0.0
+        },
+        "module_count": {
+          "n": 3,
+          "min": 606.0,
+          "max": 606.0,
+          "mean": 606.0,
+          "median": 606.0,
+          "first": 606.0,
+          "last": 606.0
+        }
+      },
+      "uptime_regressions": 0,
+      "shell_uid0_samples": 0,
+      "zram_mm_stat_lengths": [
+        9
+      ],
+      "zram_extremes": {
+        "orig_data_bytes": {
+          "min": 16883712,
+          "max": 460611584,
+          "first": 17408000,
+          "last": 396640256
+        },
+        "compr_data_bytes": {
+          "min": 4835862,
+          "max": 185271534,
+          "first": 4987987,
+          "last": 157742012
+        },
+        "mem_used_bytes": {
+          "min": 6279168,
+          "max": 189960192,
+          "first": 6287360,
+          "last": 173699072
+        },
+        "limit_bytes": {
+          "min": 0,
+          "max": 0,
+          "first": 0,
+          "last": 0
+        },
+        "max_used_bytes": {
+          "min": 6287360,
+          "max": 444350464,
+          "first": 6287360,
+          "last": 444350464
+        },
+        "same_pages": {
+          "min": 0,
+          "max": 4136,
+          "first": 0,
+          "last": 3972
+        },
+        "pages_compacted": {
+          "min": 0,
+          "max": 0,
+          "first": 0,
+          "last": 0
+        },
+        "huge_pages": {
+          "min": 2,
+          "max": 7857,
+          "first": 2,
+          "last": 7032
+        },
+        "huge_pages_since": {
+          "min": 2,
+          "max": 671670,
+          "first": 2,
+          "last": 671670
+        }
+      },
+      "zram_max_raw_snapshot": {
+        "raw_stored_bytes": 460611584,
+        "compr_data_bytes": 185271534,
+        "mem_used_bytes": 189960192,
+        "compressed_to_raw_if_coincident_maxima": 0.40222942808142664
+      }
+    }
+  ]
+}

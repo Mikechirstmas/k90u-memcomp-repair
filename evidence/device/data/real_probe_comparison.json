@@ -1,0 +1,868 @@
+{
+  "source": "real phone e73188d5, synthetic patterns, not QEMU",
+  "parsed_logs": {
+    "B_text256": {
+      "file": "E:\\test\\k90u_revalidation\\device_validation\\data\\B_probe_text256_c10_1411.log",
+      "size": 11288,
+      "pattern": 1,
+      "mib": 256,
+      "memprobe_ok": true,
+      "phase": {
+        "before_fill": {
+          "memcomp_c0": {
+            "raw_stored": 1956081664,
+            "compressed": 487050968,
+            "pool": 575479808
+          },
+          "zram_c0": {
+            "raw_stored": 4653056,
+            "compressed": 4649034,
+            "mem_used": 4661248
+          }
+        },
+        "after_pageout": {
+          "memcomp_c1": {
+            "raw_stored": 2224504832,
+            "compressed": 493012724,
+            "pool": 582762496
+          },
+          "zram_c1": {
+            "raw_stored": 4653056,
+            "compressed": 4649034,
+            "mem_used": 4661248
+          },
+          "memcomp_c10": {
+            "raw_stored": 2204868608,
+            "compressed": 488659708,
+            "pool": 581820416
+          },
+          "zram_c10": {
+            "raw_stored": 4653056,
+            "compressed": 4649034,
+            "mem_used": 4661248
+          }
+        },
+        "after_readback": {
+          "memcomp_c1": {
+            "raw_stored": 1956069376,
+            "compressed": 487048948,
+            "pool": 575479808
+          },
+          "zram_c1": {
+            "raw_stored": 4653056,
+            "compressed": 4649034,
+            "mem_used": 4661248
+          },
+          "memcomp_c10": {
+            "raw_stored": 1936334848,
+            "compressed": 482683303,
+            "pool": 574537728
+          },
+          "zram_c10": {
+            "raw_stored": 4653056,
+            "compressed": 4649034,
+            "mem_used": 4661248
+          }
+        }
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "ok": true,
+          "read_ms": 421.812656,
+          "minflt": 1,
+          "majflt": 65536
+        },
+        {
+          "cycle": 2,
+          "ok": true,
+          "read_ms": 441.682968,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 3,
+          "ok": true,
+          "read_ms": 437.448281,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 4,
+          "ok": true,
+          "read_ms": 232.241198,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 5,
+          "ok": true,
+          "read_ms": 232.574531,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 6,
+          "ok": true,
+          "read_ms": 472.19375,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 7,
+          "ok": true,
+          "read_ms": 239.334688,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 8,
+          "ok": true,
+          "read_ms": 433.667812,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 9,
+          "ok": true,
+          "read_ms": 465.844166,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 10,
+          "ok": true,
+          "read_ms": 483.372135,
+          "minflt": 0,
+          "majflt": 65536
+        }
+      ]
+    },
+    "stock_text256": {
+      "file": "E:\\test\\k90u_revalidation\\device_validation\\data\\stock_probe_text256_c10_1414.log",
+      "size": 11984,
+      "pattern": 1,
+      "mib": 256,
+      "memprobe_ok": true,
+      "phase": {
+        "before_fill": {
+          "zram_c0": {
+            "raw_stored": 387903488,
+            "compressed": 154998697,
+            "mem_used": 173428736
+          }
+        },
+        "after_pageout": {
+          "zram_c1": {
+            "raw_stored": 656338944,
+            "compressed": 163910105,
+            "mem_used": 182861824
+          },
+          "zram_c10": {
+            "raw_stored": 655028224,
+            "compressed": 163463050,
+            "mem_used": 182845440
+          }
+        },
+        "after_readback": {
+          "zram_c1": {
+            "raw_stored": 387903488,
+            "compressed": 154951221,
+            "mem_used": 173457408
+          },
+          "zram_c10": {
+            "raw_stored": 386592768,
+            "compressed": 154551642,
+            "mem_used": 173498368
+          }
+        }
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "ok": true,
+          "read_ms": 242.231875,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 2,
+          "ok": true,
+          "read_ms": 264.876719,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 3,
+          "ok": true,
+          "read_ms": 263.71901,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 4,
+          "ok": true,
+          "read_ms": 264.279531,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 5,
+          "ok": true,
+          "read_ms": 264.613073,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 6,
+          "ok": true,
+          "read_ms": 263.558333,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 7,
+          "ok": true,
+          "read_ms": 263.187239,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 8,
+          "ok": true,
+          "read_ms": 264.167292,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 9,
+          "ok": true,
+          "read_ms": 263.867343,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 10,
+          "ok": true,
+          "read_ms": 276.012656,
+          "minflt": 0,
+          "majflt": 65536
+        }
+      ]
+    },
+    "B_random256": {
+      "file": "E:\\test\\k90u_revalidation\\device_validation\\data\\B_probe_random256_c10_1411.log",
+      "size": 11194,
+      "pattern": 2,
+      "mib": 256,
+      "memprobe_ok": true,
+      "phase": {
+        "before_fill": {
+          "memcomp_c0": {
+            "raw_stored": 1981186048,
+            "compressed": 492932805,
+            "pool": 577089536
+          },
+          "zram_c0": {
+            "raw_stored": 4681728,
+            "compressed": 4677706,
+            "mem_used": 4689920
+          }
+        },
+        "after_pageout": {
+          "memcomp_c1": {
+            "raw_stored": 1981186048,
+            "compressed": 492932805,
+            "pool": 577089536
+          },
+          "zram_c1": {
+            "raw_stored": 4681728,
+            "compressed": 4677706,
+            "mem_used": 4689920
+          },
+          "memcomp_c10": {
+            "raw_stored": 1981292544,
+            "compressed": 492930470,
+            "pool": 577089536
+          },
+          "zram_c10": {
+            "raw_stored": 273088512,
+            "compressed": 273084490,
+            "mem_used": 273096704
+          }
+        },
+        "after_readback": {
+          "memcomp_c1": {
+            "raw_stored": 1981186048,
+            "compressed": 492932805,
+            "pool": 577089536
+          },
+          "zram_c1": {
+            "raw_stored": 4681728,
+            "compressed": 4677706,
+            "mem_used": 4689920
+          },
+          "memcomp_c10": {
+            "raw_stored": 1981292544,
+            "compressed": 492930470,
+            "pool": 577089536
+          },
+          "zram_c10": {
+            "raw_stored": 4653056,
+            "compressed": 4649034,
+            "mem_used": 4661248
+          }
+        }
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "ok": true,
+          "read_ms": 7.765312,
+          "minflt": 1,
+          "majflt": 0
+        },
+        {
+          "cycle": 2,
+          "ok": true,
+          "read_ms": 244.46276,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 3,
+          "ok": true,
+          "read_ms": 7.86875,
+          "minflt": 0,
+          "majflt": 0
+        },
+        {
+          "cycle": 4,
+          "ok": true,
+          "read_ms": 255.695573,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 5,
+          "ok": true,
+          "read_ms": 7.856094,
+          "minflt": 0,
+          "majflt": 0
+        },
+        {
+          "cycle": 6,
+          "ok": true,
+          "read_ms": 264.455156,
+          "minflt": 0,
+          "majflt": 65529
+        },
+        {
+          "cycle": 7,
+          "ok": true,
+          "read_ms": 9.182135,
+          "minflt": 0,
+          "majflt": 7
+        },
+        {
+          "cycle": 8,
+          "ok": true,
+          "read_ms": 262.477813,
+          "minflt": 0,
+          "majflt": 65529
+        },
+        {
+          "cycle": 9,
+          "ok": true,
+          "read_ms": 9.321563,
+          "minflt": 0,
+          "majflt": 7
+        },
+        {
+          "cycle": 10,
+          "ok": true,
+          "read_ms": 261.714583,
+          "minflt": 0,
+          "majflt": 65529
+        }
+      ]
+    },
+    "stock_random256": {
+      "file": "E:\\test\\k90u_revalidation\\device_validation\\data\\stock_probe_random256_c10_1414.log",
+      "size": 11984,
+      "pattern": 2,
+      "mib": 256,
+      "memprobe_ok": true,
+      "phase": {
+        "before_fill": {
+          "zram_c0": {
+            "raw_stored": 405204992,
+            "compressed": 160677619,
+            "mem_used": 175665152
+          }
+        },
+        "after_pageout": {
+          "zram_c1": {
+            "raw_stored": 673640448,
+            "compressed": 429113075,
+            "mem_used": 444100608
+          },
+          "zram_c10": {
+            "raw_stored": 657387520,
+            "compressed": 423935254,
+            "mem_used": 442195968
+          }
+        },
+        "after_readback": {
+          "zram_c1": {
+            "raw_stored": 405204992,
+            "compressed": 160848046,
+            "mem_used": 175915008
+          },
+          "zram_c10": {
+            "raw_stored": 388952064,
+            "compressed": 155499798,
+            "mem_used": 173760512
+          }
+        }
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "ok": true,
+          "read_ms": 261.975364,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 2,
+          "ok": true,
+          "read_ms": 308.625625,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 3,
+          "ok": true,
+          "read_ms": 293.663281,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 4,
+          "ok": true,
+          "read_ms": 306.881979,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 5,
+          "ok": true,
+          "read_ms": 293.456094,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 6,
+          "ok": true,
+          "read_ms": 307.260781,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 7,
+          "ok": true,
+          "read_ms": 274.717135,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 8,
+          "ok": true,
+          "read_ms": 262.517135,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 9,
+          "ok": true,
+          "read_ms": 260.41776,
+          "minflt": 0,
+          "majflt": 65536
+        },
+        {
+          "cycle": 10,
+          "ok": true,
+          "read_ms": 262.534948,
+          "minflt": 0,
+          "majflt": 65536
+        }
+      ]
+    },
+    "B_mixed64": {
+      "file": "E:\\test\\k90u_revalidation\\device_validation\\data\\B_probe_mixed64_c2_1410.log",
+      "size": 7256,
+      "pattern": 3,
+      "mib": 64,
+      "memprobe_ok": true,
+      "phase": {
+        "before_fill": {
+          "memcomp_c0": {
+            "raw_stored": 1981816832,
+            "compressed": 493080226,
+            "pool": 577097728
+          },
+          "zram_c0": {
+            "raw_stored": 4419584,
+            "compressed": 4415562,
+            "mem_used": 4427776
+          }
+        },
+        "after_pageout": {
+          "memcomp_c1": {
+            "raw_stored": 2032148480,
+            "compressed": 493825698,
+            "pool": 577957888
+          },
+          "zram_c1": {
+            "raw_stored": 4419584,
+            "compressed": 4415562,
+            "mem_used": 4427776
+          },
+          "memcomp_c2": {
+            "raw_stored": 2032140288,
+            "compressed": 493823797,
+            "pool": 577957888
+          },
+          "zram_c2": {
+            "raw_stored": 21196800,
+            "compressed": 21192778,
+            "mem_used": 21204992
+          }
+        },
+        "after_readback": {
+          "memcomp_c1": {
+            "raw_stored": 1981808640,
+            "compressed": 493078325,
+            "pool": 577097728
+          },
+          "zram_c1": {
+            "raw_stored": 4419584,
+            "compressed": 4415562,
+            "mem_used": 4427776
+          },
+          "memcomp_c2": {
+            "raw_stored": 1981808640,
+            "compressed": 493078325,
+            "pool": 577097728
+          },
+          "zram_c2": {
+            "raw_stored": 4681728,
+            "compressed": 4677706,
+            "mem_used": 4689920
+          }
+        }
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "ok": true,
+          "read_ms": 72.365156,
+          "minflt": 4097,
+          "majflt": 8192
+        },
+        {
+          "cycle": 2,
+          "ok": true,
+          "read_ms": 93.677343,
+          "minflt": 4096,
+          "majflt": 12288
+        }
+      ]
+    },
+    "stock_mixed64": {
+      "file": "E:\\test\\k90u_revalidation\\device_validation\\data\\stock_probe_mixed64_c2_1415.log",
+      "size": 8016,
+      "pattern": 3,
+      "mib": 64,
+      "memprobe_ok": true,
+      "phase": {
+        "before_fill": {
+          "zram_c0": {
+            "raw_stored": 405016576,
+            "compressed": 160393107,
+            "mem_used": 174313472
+          }
+        },
+        "after_pageout": {
+          "zram_c1": {
+            "raw_stored": 472125440,
+            "compressed": 178284248,
+            "mem_used": 192237568
+          },
+          "zram_c2": {
+            "raw_stored": 472125440,
+            "compressed": 178285889,
+            "mem_used": 192299008
+          }
+        },
+        "after_readback": {
+          "zram_c1": {
+            "raw_stored": 405016576,
+            "compressed": 160394748,
+            "mem_used": 174432256
+          },
+          "zram_c2": {
+            "raw_stored": 405016576,
+            "compressed": 160394748,
+            "mem_used": 174403584
+          }
+        }
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "ok": true,
+          "read_ms": 57.015937,
+          "minflt": 0,
+          "majflt": 16384
+        },
+        {
+          "cycle": 2,
+          "ok": true,
+          "read_ms": 64.611562,
+          "minflt": 0,
+          "majflt": 16384
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "text256": {
+      "input_mib": 256,
+      "integrity": {
+        "B_cycles_ok": 10,
+        "B_cycles_total": 10,
+        "stock_cycles_ok": 10,
+        "stock_cycles_total": 10
+      },
+      "B": {
+        "engine": "MEMCOMP zstd",
+        "delta": {
+          "raw_stored": 268423168,
+          "compressed": 5961756,
+          "pool": 7282688
+        }
+      },
+      "stock": {
+        "engine": "stock zram lzo-rle",
+        "delta": {
+          "raw_stored": 268435456,
+          "compressed": 8911408,
+          "mem_used": 9433088
+        }
+      },
+      "saving_pool_bytes": 2150400,
+      "saving_pool_percent": 22.796352583586625,
+      "saving_compressed_bytes": 2949652,
+      "saving_compressed_percent": 33.099730143654064
+    },
+    "random256": {
+      "input_mib": 256,
+      "integrity": {
+        "B_cycles_ok": 10,
+        "B_cycles_total": 10,
+        "stock_cycles_ok": 10,
+        "stock_cycles_total": 10
+      },
+      "B": {
+        "memcomp_delta": {
+          "raw_stored": 0,
+          "compressed": 0,
+          "pool": 0
+        },
+        "zram_final_delta_after_10_cycles": {
+          "raw_stored": 268406784,
+          "compressed": 268406784,
+          "mem_used": 268406784
+        }
+      },
+      "stock": {
+        "engine": "zram lzo-rle",
+        "delta": {
+          "raw_stored": 268435456,
+          "compressed": 268435456,
+          "mem_used": 268435456
+        }
+      },
+      "interpretation": "B retained random pages in zram, not MEMCOMP; both physical-footprint increments are 256 MiB within concurrent-sampling/accounting noise."
+    },
+    "mixed64": {
+      "input_mib": 64,
+      "B_memcomp_delta": {
+        "raw_stored": 50331648,
+        "compressed": 745472,
+        "pool": 860160
+      },
+      "B_zram_delta": {
+        "raw_stored": 16777216,
+        "compressed": 16777216,
+        "mem_used": 16777216
+      },
+      "B_combined_physical_delta_compressed": 17522688,
+      "B_combined_physical_delta_pool": 17637376,
+      "stock_zram_delta": {
+        "raw_stored": 67108864,
+        "compressed": 17891141,
+        "mem_used": 17924096
+      },
+      "saving_pool_bytes": 286720,
+      "saving_pool_percent": 1.59963436928702,
+      "saving_compressed_bytes": 368453,
+      "saving_compressed_percent": 2.0594158863316765,
+      "integrity": {
+        "B_cycles_ok": 2,
+        "stock_cycles_ok": 2
+      }
+    },
+    "latency_observation_only": {
+      "by_log": {
+        "B_text256": {
+          "all_ok_readback_ms": [
+            421.812656,
+            441.682968,
+            437.448281,
+            232.241198,
+            232.574531,
+            472.19375,
+            239.334688,
+            433.667812,
+            465.844166,
+            483.372135
+          ],
+          "all_mean_ms": 386.0172185,
+          "effective_major_fault_cycles_ms": [
+            421.812656,
+            441.682968,
+            437.448281,
+            232.241198,
+            232.574531,
+            472.19375,
+            239.334688,
+            433.667812,
+            465.844166,
+            483.372135
+          ],
+          "effective_mean_ms": 386.0172185,
+          "effective_cycles": 10
+        },
+        "stock_text256": {
+          "all_ok_readback_ms": [
+            242.231875,
+            264.876719,
+            263.71901,
+            264.279531,
+            264.613073,
+            263.558333,
+            263.187239,
+            264.167292,
+            263.867343,
+            276.012656
+          ],
+          "all_mean_ms": 263.0513071,
+          "effective_major_fault_cycles_ms": [
+            242.231875,
+            264.876719,
+            263.71901,
+            264.279531,
+            264.613073,
+            263.558333,
+            263.187239,
+            264.167292,
+            263.867343,
+            276.012656
+          ],
+          "effective_mean_ms": 263.0513071,
+          "effective_cycles": 10
+        },
+        "B_random256": {
+          "all_ok_readback_ms": [
+            7.765312,
+            244.46276,
+            7.86875,
+            255.695573,
+            7.856094,
+            264.455156,
+            9.182135,
+            262.477813,
+            9.321563,
+            261.714583
+          ],
+          "all_mean_ms": 133.0799739,
+          "effective_major_fault_cycles_ms": [
+            244.46276,
+            255.695573,
+            264.455156,
+            262.477813,
+            261.714583
+          ],
+          "effective_mean_ms": 257.761177,
+          "effective_cycles": 5
+        },
+        "stock_random256": {
+          "all_ok_readback_ms": [
+            261.975364,
+            308.625625,
+            293.663281,
+            306.881979,
+            293.456094,
+            307.260781,
+            274.717135,
+            262.517135,
+            260.41776,
+            262.534948
+          ],
+          "all_mean_ms": 283.2050102,
+          "effective_major_fault_cycles_ms": [
+            261.975364,
+            308.625625,
+            293.663281,
+            306.881979,
+            293.456094,
+            307.260781,
+            274.717135,
+            262.517135,
+            260.41776,
+            262.534948
+          ],
+          "effective_mean_ms": 283.2050102,
+          "effective_cycles": 10
+        },
+        "B_mixed64": {
+          "all_ok_readback_ms": [
+            72.365156,
+            93.677343
+          ],
+          "all_mean_ms": 83.0212495,
+          "effective_major_fault_cycles_ms": [],
+          "effective_mean_ms": null,
+          "effective_cycles": 0
+        },
+        "stock_mixed64": {
+          "all_ok_readback_ms": [
+            57.015937,
+            64.611562
+          ],
+          "all_mean_ms": 60.8137495,
+          "effective_major_fault_cycles_ms": [
+            57.015937,
+            64.611562
+          ],
+          "effective_mean_ms": 60.8137495,
+          "effective_cycles": 2
+        }
+      },
+      "warning": "Not a matched thermal/CPU benchmark: B text/random were collected after prior game/stress and higher thermal/load; B random also had alternating non-evicting MADV_PAGEOUT calls. Do not claim speed-up."
+    }
+  }
+}

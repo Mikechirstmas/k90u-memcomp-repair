@@ -1,0 +1,3 @@
+﻿2026-12-23T13:49:00.5823663+08:00 collector_start serial=e73188d5 duration_hours=24 interval_s=10 csv=E:\test\k90u_revalidation\device_validation\data\B_soak_20261223_134900.csv adb=C:\Windows\System32\adb.exe
+2026-12-23T13:49:00.6431618+08:00 connection_lost state=
+2026-12-23T13:53:42.8142807+08:00 connection_restored after_failed_samples=28

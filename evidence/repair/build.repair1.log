@@ -1,0 +1,150 @@
+make: Entering directory '/root/k90u_repair_work'
+make[1]: Entering directory '/root/k90u_repair_out'
+  GEN     Makefile
+  DESCEND bpf/resolve_btfids
+  CALL    /root/k90u_repair_work/scripts/checksyscalls.sh
+  INSTALL libsubcmd_headers
+  CC [M]  mm/zsmalloc.o
+  CHK     kernel/kheaders_data.tar.xz
+  GEN     kernel/kheaders_data.tar.xz
+  AR      mm/built-in.a
+  CC [M]  kernel/kheaders.o
+  AR      built-in.a
+  AR      vmlinux.a
+  LD      vmlinux.o
+  OBJCOPY modules.builtin.modinfo
+  GEN     modules.builtin
+  GEN     .vmlinux.objs
+  MODPOST Module.symvers
+  GEN     vmlinux.symvers
+  UPD     include/generated/utsversion.h
+  CC      init/version-timestamp.o
+  LD      .tmp_vmlinux.btf
+  BTF     .btf.vmlinux.bin.o
+  LD      .tmp_vmlinux.kallsyms1
+  NM      .tmp_vmlinux.kallsyms1.syms
+  KSYMS   .tmp_vmlinux.kallsyms1.S
+  AS      .tmp_vmlinux.kallsyms1.o
+  LD      .tmp_vmlinux.kallsyms2
+  NM      .tmp_vmlinux.kallsyms2.syms
+  KSYMS   .tmp_vmlinux.kallsyms2.S
+  AS      .tmp_vmlinux.kallsyms2.o
+  LD      vmlinux
+  BTFIDS  vmlinux
+WARN: multiple IDs found for 'seq_file': 902, 22550 - using 902
+WARN: multiple IDs found for 'file': 283, 22564 - using 283
+WARN: multiple IDs found for 'task_struct': 319, 22573 - using 319
+WARN: multiple IDs found for 'cgroup': 886, 22589 - using 886
+WARN: multiple IDs found for 'vm_area_struct': 404, 22608 - using 404
+WARN: multiple IDs found for 'inode': 187, 22629 - using 187
+WARN: multiple IDs found for 'path': 1621, 22925 - using 1621
+WARN: multiple IDs found for 'inode': 187, 23777 - using 187
+WARN: multiple IDs found for 'cgroup': 886, 23969 - using 886
+WARN: multiple IDs found for 'file': 283, 23983 - using 283
+WARN: multiple IDs found for 'task_struct': 319, 23992 - using 319
+WARN: multiple IDs found for 'vm_area_struct': 404, 24114 - using 404
+WARN: multiple IDs found for 'path': 1621, 24159 - using 1621
+WARN: multiple IDs found for 'seq_file': 902, 24231 - using 902
+  NM      System.map
+  SORTTAB vmlinux
+  OBJCOPY arch/arm64/boot/Image
+  BTF [M] arch/arm64/geniezone/gzvm.ko
+  BTF [M] kernel/time/time_test.ko
+  LD [M]  kernel/kheaders.ko
+  LD [M]  mm/zsmalloc.ko
+  BTF [M] fs/ext4/ext4-inode-test.ko
+  BTF [M] fs/fat/fat_test.ko
+  BTF [M] lib/kunit/kunit.ko
+  BTF [M] lib/kunit/kunit-test.ko
+  BTF [M] lib/kunit/kunit-example-test.ko
+  BTF [M] lib/crypto/libarc4.ko
+  BTF [M] drivers/clk/clk_test.ko
+  BTF [M] drivers/clk/clk-gate_test.ko
+  BTF [M] mm/zsmalloc.ko
+  BTF [M] kernel/kheaders.ko
+  BTF [M] drivers/virtio/virtio_pci_modern_dev.ko
+  BTF [M] drivers/virtio/virtio_pci_legacy_dev.ko
+  BTF [M] drivers/virtio/virtio_pci.ko
+  BTF [M] drivers/virtio/virtio_balloon.ko
+  BTF [M] drivers/char/hw_random/cctrng.ko
+  BTF [M] drivers/char/virtio_console.ko
+  BTF [M] drivers/base/regmap/regmap-kunit.ko
+  BTF [M] drivers/base/regmap/regmap-ram.ko
+  BTF [M] drivers/base/regmap/regmap-raw-ram.ko
+  BTF [M] drivers/block/virtio_blk.ko
+  BTF [M] drivers/block/zram/zram.ko
+  BTF [M] drivers/misc/open-dice.ko
+  BTF [M] drivers/misc/vcpu_stall_detector.ko
+  BTF [M] drivers/net/macsec.ko
+  BTF [M] drivers/net/mii.ko
+  BTF [M] drivers/net/can/dev/can-dev.ko
+  BTF [M] drivers/net/can/vcan.ko
+  BTF [M] drivers/net/can/slcan/slcan.ko
+  BTF [M] drivers/net/ppp/ppp_generic.ko
+  BTF [M] drivers/net/ppp/bsd_comp.ko
+  BTF [M] drivers/net/ppp/ppp_deflate.ko
+  BTF [M] drivers/net/ppp/ppp_mppe.ko
+  BTF [M] drivers/net/ppp/pppox.ko
+  BTF [M] drivers/net/ppp/pptp.ko
+  BTF [M] drivers/net/slip/slhc.ko
+  BTF [M] drivers/net/wwan/wwan.ko
+  BTF [M] drivers/net/usb/rtl8150.ko
+  BTF [M] drivers/net/usb/r8152.ko
+  BTF [M] drivers/net/usb/ax88179_178a.ko
+  BTF [M] drivers/net/usb/asix.ko
+  BTF [M] drivers/net/usb/cdc_ether.ko
+  BTF [M] drivers/net/usb/cdc_eem.ko
+  BTF [M] drivers/net/usb/usbnet.ko
+  BTF [M] drivers/net/usb/cdc_ncm.ko
+  BTF [M] drivers/net/usb/aqc111.ko
+  BTF [M] drivers/net/usb/r8153_ecm.ko
+  BTF [M] drivers/usb/mon/usbmon.ko
+  BTF [M] drivers/usb/class/cdc-acm.ko
+  BTF [M] drivers/usb/serial/usbserial.ko
+  BTF [M] drivers/usb/serial/ftdi_sio.ko
+  BTF [M] drivers/input/tests/input_test.ko
+  BTF [M] drivers/rtc/lib_test.ko
+  BTF [M] drivers/ptp/ptp.ko
+  BTF [M] drivers/ptp/ptp_kvm.ko
+  BTF [M] drivers/hid/hid-uclogic-test.ko
+  BTF [M] drivers/iio/test/iio-test-format.ko
+  BTF [M] drivers/pps/pps_core.ko
+  BTF [M] drivers/bluetooth/hci_uart.ko
+  BTF [M] drivers/bluetooth/btsdio.ko
+  BTF [M] drivers/bluetooth/btbcm.ko
+  BTF [M] drivers/bluetooth/btqca.ko
+  BTF [M] sound/soc/soc-topology-test.ko
+  BTF [M] sound/soc/soc-utils-test.ko
+  BTF [M] net/core/dev_addr_lists_test.ko
+  BTF [M] net/vmw_vsock/vmw_vsock_virtio_transport.ko
+  BTF [M] net/8021q/8021q.ko
+  BTF [M] net/tls/tls.ko
+  BTF [M] net/can/can.ko
+  BTF [M] net/can/can-raw.ko
+  BTF [M] net/can/can-bcm.ko
+  BTF [M] net/can/can-gw.ko
+  BTF [M] net/bluetooth/bluetooth.ko
+  BTF [M] net/bluetooth/rfcomm/rfcomm.ko
+  BTF [M] net/bluetooth/hidp/hidp.ko
+  BTF [M] net/l2tp/l2tp_core.ko
+  BTF [M] net/l2tp/l2tp_ppp.ko
+  BTF [M] net/tipc/tipc.ko
+  BTF [M] net/tipc/diag.ko
+  BTF [M] net/rfkill/rfkill.ko
+  BTF [M] net/9p/9pnet.ko
+  BTF [M] net/9p/9pnet_fd.ko
+  BTF [M] net/6lowpan/6lowpan.ko
+  BTF [M] net/6lowpan/nhc_dest.ko
+  BTF [M] net/6lowpan/nhc_fragment.ko
+  BTF [M] net/6lowpan/nhc_hop.ko
+  BTF [M] net/6lowpan/nhc_ipv6.ko
+  BTF [M] net/6lowpan/nhc_mobility.ko
+  BTF [M] net/6lowpan/nhc_routing.ko
+  BTF [M] net/6lowpan/nhc_udp.ko
+  BTF [M] net/ieee802154/6lowpan/ieee802154_6lowpan.ko
+  BTF [M] net/ieee802154/ieee802154.ko
+  BTF [M] net/ieee802154/ieee802154_socket.ko
+  BTF [M] net/mac802154/mac802154.ko
+  BTF [M] net/nfc/nfc.ko
+make[1]: Leaving directory '/root/k90u_repair_out'
+make: Leaving directory '/root/k90u_repair_work'

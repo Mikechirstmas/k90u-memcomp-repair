@@ -1,0 +1,3 @@
+# Evidence archive: preserve every byte. SHA256SUMS refers to working-tree bytes.
+# Disable Git's EOL conversion and text normalization for all paths.
+* -text

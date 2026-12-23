@@ -1,0 +1,749 @@
+[    0.000000][    T0] Booting Linux on physical CPU 0x0000000000 [0x411fd070]
+[    0.000000][    T0] Linux version 6.6.118-4k (root@DESKTOP-1L488CI) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Wed Dec 23 01:00:33 CST 2026
+[    0.000000][    T0] KASLR enabled
+[    0.000000][    T0] random: crng init done
+[    0.000000][    T0] Machine model: linux,dummy-virt
+[    0.000000][    T0] stackdepot: disabled
+[    0.000000][    T0] KVM is not available. Ignoring kvm-arm.mode
+[    0.000000][    T0] earlycon: pl11 at MMIO 0x0000000009000000 (options '')
+[    0.000000][    T0] printk: bootconsole [pl11] enabled
+[    0.000000][    T0] Enabling dynamic shadow call stack
+[    0.000000][    T0] efi: UEFI not found.
+[    0.000000][    T0] Zone ranges:
+[    0.000000][    T0]   DMA32    [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000][    T0]   Normal   empty
+[    0.000000][    T0] Movable zone start for each node
+[    0.000000][    T0] NoSplit zone start for each node
+[    0.000000][    T0] NoMerge zone start for each node
+[    0.000000][    T0] Early memory node ranges
+[    0.000000][    T0]   node   0: [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000][    T0] Initmem setup node 0 [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000][    T0] cma: Reserved 16 MiB at 0x00000000bca00000 on node -1
+[    0.000000][    T0] psci: probing for conduit method from DT.
+[    0.000000][    T0] psci: PSCIv1.1 detected in firmware.
+[    0.000000][    T0] psci: Using standard PSCI v0.2 function IDs
+[    0.000000][    T0] psci: Trusted OS migration not required
+[    0.000000][    T0] psci: SMC Calling Convention v1.0
+[    0.000000][    T0] 'bootconfig' found on command line, but no bootconfig found
+[    0.000000][    T0] percpu: Embedded 31 pages/cpu s88296 r8192 d30488 u126976
+[    0.000000][    T0] Detected PIPT I-cache on CPU0
+[    0.000000][    T0] CPU features: SYS_ID_AA64MMFR1_EL1[11:8]: already set to 0
+[    0.000000][    T0] CPU features: detected: Spectre-v2
+[    0.000000][    T0] CPU features: detected: Spectre-v3a
+[    0.000000][    T0] CPU features: detected: Spectre-v4
+[    0.000000][    T0] CPU features: detected: Spectre-BHB
+[    0.000000][    T0] CPU features: kernel page table isolation forced ON by KASLR
+[    0.000000][    T0] CPU features: detected: Kernel page table isolation (KPTI)
+[    0.000000][    T0] CPU features: detected: ARM erratum 834220
+[    0.000000][    T0] CPU features: detected: ARM erratum 1742098
+[    0.000000][    T0] CPU features: detected: ARM erratum 832075
+[    0.000000][    T0] CPU features: detected: ARM errata 1165522, 1319367, or 1530923
+[    0.000000][    T0] alternatives: applying boot alternatives
+[    0.000000][    T0] Kernel command line: console=ttynull stack_depot_disable=on cgroup_disable=pressure kasan.stacktrace=off kvm-arm.mode=protected bootconfig ioremap_guard console=ttyAMA0 earlycon=pl011,0x9000000 rdinit=/init panic=1 memcomp_selftest.allow_swapoff=1
+[    0.000000][    T0] cgroup: Disabling pressure control group feature
+[    0.000000][    T0] printk: log buffer data + meta data: 131072 + 458752 = 589824 bytes
+[    0.000000][    T0] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    0.000000][    T0] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.000000][    T0] Built 1 zonelists, mobility grouping on.  Total pages: 516096
+[    0.000000][    T0] mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+[    0.000000][    T0] software IO TLB: SWIOTLB bounce buffer size adjusted to 2MB
+[    0.000000][    T0] software IO TLB: area num 2.
+[    0.000000][    T0] software IO TLB: mapped [mem 0x00000000bc600000-0x00000000bc800000] (2MB)
+[    0.000000][    T0] Memory: 1998656K/2097152K available (17088K kernel code, 2086K rwdata, 12640K rodata, 4224K init, 677K bss, 82112K reserved, 16384K cma-reserved)
+[    0.000000][    T0] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+[    0.000000][    T0] trace event string verifier disabled
+[    0.000000][    T0] rcu: Preemptible hierarchical RCU implementation.
+[    0.000000][    T0] rcu: 	RCU event tracing is enabled.
+[    0.000000][    T0] rcu: 	RCU restricting CPUs from NR_CPUS=32 to nr_cpu_ids=2.
+[    0.000000][    T0] rcu: 	RCU priority boosting: priority 1 delay 500 ms.
+[    0.000000][    T0] 	Trampoline variant of Tasks RCU enabled.
+[    0.000000][    T0] 	Tracing variant of Tasks RCU enabled.
+[    0.000000][    T0] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000][    T0] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+[    0.000000][    T0] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000][    T0] Root IRQ handler: gic_handle_irq
+[    0.000000][    T0] GICv2m: range[mem 0x08020000-0x08020fff], SPI[80:143]
+[    0.000000][    T0] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000][    T0] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000][    T0] clocksource: arch_sys_counter: mask: 0x1ffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000071][    T0] sched_clock: 57 bits at 63MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.020276][    T0] kfence: initialized - using 524288 bytes for 63 objects at 0x(____ptrval____)-0x(____ptrval____)
+[    0.047170][    T0] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=250000)
+[    0.071978][    T0] pid_max: default: 32768 minimum: 301
+[    0.084489][    T0] LSM: initializing lsm=capability,selinux,bpf,integrity
+[    0.100080][    T0] SELinux:  Initializing.
+[    0.109753][    T0] LSM support for eBPF active
+[    0.121804][    T0] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.141207][    T0] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.180139][    T1] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[    0.202971][    T1] RCU Tasks: Setting shift to 1 and lim to 1 rcu_task_cb_adjust=1.
+[    0.221004][    T1] RCU Tasks Trace: Setting shift to 1 and lim to 1 rcu_task_cb_adjust=1.
+[    0.240191][    T1] rcu: Hierarchical SRCU implementation.
+[    0.253704][    T1] rcu: 	Max phase no-delay instances is 1000.
+[    0.273744][    T1] dyndbg: Ignore empty _ddebug table in a CONFIG_DYNAMIC_DEBUG_CORE build
+[    0.293696][    T1] EFI services will not be available.
+[    0.306689][    T1] smp: Bringing up secondary CPUs ...
+[    0.321275][    T0] Detected PIPT I-cache on CPU1
+[    0.322182][    T0] CPU1: Booted secondary processor 0x0000000001 [0x411fd070]
+[    0.326014][    T1] smp: Brought up 1 node, 2 CPUs
+[    0.365653][    T1] SMP: Total of 2 processors activated.
+[    0.377023][    T1] CPU features: detected: 32-bit EL0 Support
+[    0.390949][    T1] CPU features: detected: 32-bit EL1 Support
+[    0.402052][    T1] CPU features: detected: CRC32 instructions
+[    0.418279][    T1] CPU features: emulated: Privileged Access Never (PAN) using TTBR0_EL1 switching
+[    0.442206][    T1] CPU: All CPU(s) started at EL1
+[    0.451967][    T1] alternatives: applying system-wide alternatives
+[    0.488438][    T1] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.514175][    T1] futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.536536][    T1] pinctrl core: initialized pinctrl subsystem
+[    0.564800][    T1] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.591907][    T1] DMA: preallocated 256 KiB GFP_KERNEL pool for atomic allocations
+[    0.611161][    T1] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.631576][    T1] audit: initializing netlink subsys (disabled)
+[    0.649255][   T30] audit: type=2000 audit(0.224:1): state=initialized audit_enabled=0 res=1
+[    0.671853][    T1] thermal_sys: Registered thermal governor 'bang_bang'
+[    0.671925][    T1] thermal_sys: Registered thermal governor 'step_wise'
+[    0.689886][    T1] thermal_sys: Registered thermal governor 'user_space'
+[    0.704092][    T1] thermal_sys: Registered thermal governor 'power_allocator'
+[    0.720011][    T1] cpuidle: using governor menu
+[    0.747992][    T1] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.766288][    T1] ASID allocator initialised with 32768 entries
+[    0.779985][    T1] Serial: AMBA PL011 UART driver
+[    0.809971][    T1] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 13, base_baud = 0) is a PL011 rev1
+[    0.834308][    T1] printk: console [ttyAMA0] enabled
+[    0.834308][    T1] printk: console [ttyAMA0] enabled
+[    0.860302][    T1] printk: bootconsole [pl11] disabled
+[    0.860302][    T1] printk: bootconsole [pl11] disabled
+[    0.897203][    T1] Modules: 23536 pages in range for non-PLT usage
+[    0.897233][    T1] Modules: 515056 pages in range for PLT usage
+[    0.939312][    T1] iommu: Default domain type: Translated
+[    0.970636][    T1] iommu: DMA domain TLB invalidation policy: strict mode
+[    0.988977][    T1] SCSI subsystem initialized
+[    1.000725][    T1] usbcore: registered new interface driver usbfs
+[    1.015368][    T1] usbcore: registered new interface driver hub
+[    1.028828][    T1] usbcore: registered new device driver usb
+[    1.041888][    T1] mc: Linux media interface: v0.10
+[    1.052245][    T1] videodev: Linux video capture interface: v2.00
+[    1.065492][    T1] EDAC MC: Ver: 3.0.0
+[    1.076270][    T1] scmi_core: SCMI protocol bus registered
+[    1.091246][    T1] Advanced Linux Sound Architecture Driver Initialized.
+[    1.118761][    T1] clocksource: Switched to clocksource arch_sys_counter
+[    1.137779][    T1] VFS: Disk quotas dquot_6.6.0
+[    1.149220][    T1] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    1.172454][    T1] NET: Registered PF_INET protocol family
+[    1.186576][    T1] IP idents hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    1.209474][    T1] tcp_listen_portaddr_hash hash table entries: 1024 (order: 2, 16384 bytes, linear)
+[    1.230124][    T1] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    1.246974][    T1] TCP established hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    1.266410][    T1] TCP bind hash table entries: 16384 (order: 7, 524288 bytes, linear)
+[    1.285241][    T1] TCP: Hash tables configured (established 16384 bind 16384)
+[    1.303544][    T1] UDP hash table entries: 1024 (order: 3, 32768 bytes, linear)
+[    1.321239][    T1] UDP-Lite hash table entries: 1024 (order: 3, 32768 bytes, linear)
+[    1.337700][    T1] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    1.352639][    T1] NET: Registered PF_XDP protocol family
+[    1.367080][    T1] PCI: CLS 0 bytes, default 64
+[    1.384052][    T1] kvm [1]: HYP mode not available
+[    1.386132][   T12] Trying to unpack rootfs image as initramfs...
+[    1.414589][    T1] Initialise system trusted keyrings
+[    1.429718][    T1] workingset: timestamp_bits=46 max_order=19 bucket_order=0
+[    1.450431][    T1] fuse: init (API version 7.39)
+[    1.492777][   T12] Freeing initrd memory: 1212K
+[    1.511687][    T1] Key type asymmetric registered
+[    1.522109][    T1] Asymmetric key parser 'x509' registered
+[    1.535156][    T1] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 241)
+[    1.555594][    T1] io scheduler mq-deadline registered
+[    1.569718][    T1] io scheduler kyber registered
+[    1.581018][    T1] io scheduler bfq registered
+[    1.597263][    T1] pl061_gpio 9030000.pl061: PL061 GPIO chip registered
+[    1.613842][    T1] pci-host-generic 4010000000.pcie: host bridge /pcie@10000000 ranges:
+[    1.634032][    T1] pci-host-generic 4010000000.pcie:       IO 0x003eff0000..0x003effffff -> 0x0000000000
+[    1.657134][    T1] pci-host-generic 4010000000.pcie:      MEM 0x0010000000..0x003efeffff -> 0x0010000000
+[    1.678274][    T1] pci-host-generic 4010000000.pcie:      MEM 0x8000000000..0xffffffffff -> 0x8000000000
+[    1.700134][    T1] pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+[    1.721378][    T1] pci-host-generic 4010000000.pcie: ECAM at [mem 0x4010000000-0x401fffffff] for [bus 00-ff]
+[    1.745273][    T1] pci-host-generic 4010000000.pcie: PCI host bridge to bus 0000:00
+[    1.765313][    T1] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    1.779750][    T1] pci_bus 0000:00: root bus resource [io  0x0000-0xffff]
+[    1.795161][    T1] pci_bus 0000:00: root bus resource [mem 0x10000000-0x3efeffff]
+[    1.812935][    T1] pci_bus 0000:00: root bus resource [mem 0x8000000000-0xffffffffff]
+[    1.832923][    T1] pci 0000:00:00.0: [1b36:0008] type 00 class 0x060000
+[    1.852154][    T1] pci 0000:00:01.0: [1af4:1000] type 00 class 0x020000
+[    1.867912][    T1] pci 0000:00:01.0: reg 0x10: [io  0x0000-0x001f]
+[    1.881111][    T1] pci 0000:00:01.0: reg 0x14: [mem 0x00000000-0x00000fff]
+[    1.896907][    T1] pci 0000:00:01.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit pref]
+[    1.917178][    T1] pci 0000:00:01.0: reg 0x30: [mem 0x00000000-0x0007ffff pref]
+[    1.935926][    T1] pci 0000:00:02.0: [1af4:1001] type 00 class 0x010000
+[    1.951605][    T1] pci 0000:00:02.0: reg 0x10: [io  0x0000-0x007f]
+[    1.968001][    T1] pci 0000:00:02.0: reg 0x14: [mem 0x00000000-0x00000fff]
+[    1.982986][    T1] pci 0000:00:02.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit pref]
+[    2.004669][    T1] pci 0000:00:01.0: BAR 6: assigned [mem 0x10000000-0x1007ffff pref]
+[    2.022959][    T1] pci 0000:00:01.0: BAR 4: assigned [mem 0x8000000000-0x8000003fff 64bit pref]
+[    2.048565][    T1] pci 0000:00:02.0: BAR 4: assigned [mem 0x8000004000-0x8000007fff 64bit pref]
+[    2.066938][    T1] pci 0000:00:01.0: BAR 1: assigned [mem 0x10080000-0x10080fff]
+[    2.085068][    T1] pci 0000:00:02.0: BAR 1: assigned [mem 0x10081000-0x10081fff]
+[    2.103332][    T1] pci 0000:00:02.0: BAR 0: assigned [io  0x1000-0x107f]
+[    2.119460][    T1] pci 0000:00:01.0: BAR 0: assigned [io  0x1080-0x109f]
+[    2.135205][    T1] pci_bus 0000:00: resource 4 [io  0x0000-0xffff]
+[    2.148230][    T1] pci_bus 0000:00: resource 5 [mem 0x10000000-0x3efeffff]
+[    2.162380][    T1] pci_bus 0000:00: resource 6 [mem 0x8000000000-0xffffffffff]
+[    2.187193][    T1] printk: console [ttynull0] enabled
+[    2.222640][    T1] brd: module loaded
+[    2.248844][    T1] loop: module loaded
+[    2.265389][    T1] wireguard: WireGuard 1.0.0 loaded. See www.wireguard.com for information.
+[    2.284378][    T1] wireguard: Copyright (C) 2015-2019 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.
+[    2.310775][    T1] tun: Universal TUN/TAP device driver, 1.6
+[    2.327107][    T1] usbcore: registered new interface driver uas
+[    2.340214][    T1] usbcore: registered new interface driver usb-storage
+[    2.357775][    T1] usbcore: registered new interface driver xpad
+[    2.374966][    T1] rtc-pl031 9010000.pl031: registered as rtc0
+[    2.388817][    T1] rtc-pl031 9010000.pl031: setting system clock to 2026-12-22T17:04:01 UTC (1797959041)
+[    2.408221][    T1] gspca_main: v2.14.0 registered
+[    2.420116][    T1] usbcore: registered new interface driver uvcvideo
+[    2.435527][    T1] device-mapper: uevent: version 1.0.3
+[    2.449409][    T1] device-mapper: ioctl: 4.48.0-ioctl (2023-03-01) initialised: dm-devel@redhat.com
+[    2.472511][    T1] sdhci: Secure Digital Host Controller Interface driver
+[    2.486516][    T1] sdhci: Copyright(c) Pierre Ossman
+[    2.499088][    T1] sdhci-pltfm: SDHCI platform and OF driver helper
+[    2.514001][    T1] hid: raw HID events driver (C) Jiri Kosina
+[    2.531258][    T1] usbcore: registered new interface driver usbhid
+[    2.546536][    T1] usbhid: USB HID core driver
+[    2.557139][    T1] ashmem: initialized
+[    2.569164][    T1] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    2.590624][   T31] watchdog: Delayed init of the lockup detector failed: -19
+[    2.608401][    T1] gnss: GNSS driver registered with major 506
+[    2.625236][    T1] usbcore: registered new interface driver snd-usb-audio
+[    2.641741][   T31] watchdog: Hard watchdog permanently disabled
+[    2.657443][    T1] GACT probability NOT on
+[    2.667212][    T1] Mirror/redirect action on
+[    2.676304][    T1] netem: version 1.3
+[    2.685360][    T1] u32 classifier
+[    2.694327][    T1]     input device check on
+[    2.703599][    T1]     Actions configured
+[    2.763955][    T1] xt_time: kernel timezone is -0000
+[    2.775569][    T1] ipip: IPv4 and MPLS over IPv4 tunneling driver
+[    2.792119][    T1] gre: GRE over IPv4 demultiplexor driver
+[    2.803434][    T1] ip_gre: GRE over IPv4 tunneling driver
+[    2.818542][    T1] IPv4 over IPsec tunneling driver
+[    2.830499][    T1] Initializing XFRM netlink socket
+[    2.841936][    T1] IPsec XFRM device driver
+[    2.853599][    T1] NET: Registered PF_INET6 protocol family
+[    2.876877][    T1] Segment Routing with IPv6
+[    2.886485][    T1] In-situ OAM (IOAM) with IPv6
+[    2.898315][    T1] mip6: Mobile IPv6
+[    2.908345][    T1] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    2.924568][    T1] ip6_gre: GRE over IPv6 tunneling driver
+[    2.938242][    T1] NET: Registered PF_PACKET protocol family
+[    2.951828][    T1] NET: Registered PF_KEY protocol family
+[    2.965230][    T1] NET: Registered PF_VSOCK protocol family
+[    2.997405][    T1] registered taskstats version 1
+[    3.011131][    T1] Loading compiled-in X.509 certificates
+[    3.039766][    T1] Loaded X.509 cert 'Build time autogenerated kernel key: dd76521712f57c67ebc7feb70e2d0eab8788611e'
+[    3.078479][    T1] memcomp: using zstd
+[    3.109642][    T1] page_owner is disabled
+[    3.121937][    T1] Key type .fscrypt registered
+[    3.134889][    T1] Key type fscrypt-provisioning registered
+[    3.158703][    T1] input: gpio-keys as /devices/platform/gpio-keys/input/input0
+[    3.185606][    T1] clk: Disabling unused clocks
+[    3.198637][    T1] ALSA device list:
+[    3.208303][    T1]   No soundcards found.
+[    3.221279][    T1] uart-pl011 9000000.pl011: no DMA platform data
+[    3.276249][    T1] Freeing unused kernel memory: 4224K
+[    3.289763][    T1] Run /init as init process
+MCINIT begin memcomp runtime harness
+[    3.347237][    T1] request_module fs-devtmpfs succeeded, but still no fs?
+MCINIT mount devtmpfs: No such device
+MCINIT /sys/kernel/mm/memcomp/compressor:
+zstd
+MCINIT /sys/kernel/mm/memcomp/stat:
+0 0 0
+MCINIT /proc/meminfo:
+MemTotal:        2020476 kB
+MemFree:         1978548 kB
+MemAvailable:    1945380 kB
+Buffers:               0 kB
+Cached:             2792 kB
+SwapCached:            0 kB
+Active:             2760 kB
+Inactive:              0 kB
+Active(anon):       2760 kB
+Inactive(anon):        0 kB
+Active(file):          0 kB
+Inactive(file):        0 kB
+Unevictable:           0 kB
+Mlocked:               0 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+Dirty:                 0 kB
+Writeback:             0 kB
+AnonPages:             0 kB
+Mapped:              588 kB
+Shmem:              2792 kB
+KReclaimable:       1244 kB
+Slab:              11772 kB
+SReclaimable:       1244 kB
+SUnreclaim:        10528 kB
+KernelStack:         928 kB
+ShadowCallStack:     228 kB
+PageTables:            4 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     1010236 kB
+Committed_AS:       3108 kB
+VmallocTotal:   257687552 kB
+VmallocUsed:       11876 kB
+VmallocChunk:          0 kB
+Percpu:              320 kB
+AnonHugePages:         0 kB
+ShmemHugePages:        0 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+CmaTotal:          16384 kB
+CmaFree:           15620 kB
+MCINIT /proc/swaps:
+Filename				Type		Size		Used		Priority
+MCINIT module loaded: /virtio_pci_legacy_dev.ko
+MCINIT module loaded: /virtio_pci_modern_dev.ko
+[    3.771328][    T1] virtio-pci 0000:00:01.0: enabling device (0000 -> 0003)
+[    3.790476][    T1] virtio-pci 0000:00:02.0: enabling device (0000 -> 0003)
+MCINIT module loaded: /virtio_pci.ko
+[    3.827503][    T1] virtio_blk virtio1: 2/0/0 default/read/poll queues
+[    3.853919][    T1] virtio_blk virtio1: [vda] 524288 512-byte logical blocks (268 MB/256 MiB)
+MCINIT module loaded: /virtio_blk.ko
+MCINIT created /dev/vda as block 253:0
+[    3.910592][    T1] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+MCINIT swapon /dev/vda succeeded; disposable guest swapoff authorized
+MCINIT /proc/swaps:
+Filename				Type		Size		Used		Priority
+/dev/vda                                partition	262140		0		-2
+MCSTAT sample=1 stored=0 compressed=0 pool=0
+MCINIT running memcomp_selftest 25 repetitions (disposable swap device + swapoff)
+TAP version 13
+1..8
+MCSTAT sample=65 stored=4096 compressed=0 pool=0
+MCSTAT sample=70 stored=4096 compressed=0 pool=12288
+MCSTAT sample=71 stored=65536 compressed=1260 pool=12288
+MCSTAT sample=72 stored=155648 compressed=3108 pool=12288
+MCSTAT sample=73 stored=221184 compressed=4452 pool=12288
+MCSTAT sample=74 stored=270336 compressed=5544 pool=12288
+MCSTAT sample=75 stored=372736 compressed=7560 pool=12288
+MCSTAT sample=76 stored=425984 compressed=8652 pool=12288
+MCSTAT sample=77 stored=536576 compressed=10920 pool=24576
+MCSTAT sample=78 stored=622592 compressed=12684 pool=24576
+MCSTAT sample=79 stored=712704 compressed=14616 pool=24576
+MCSTAT sample=80 stored=802816 compressed=16464 pool=24576
+MCSTAT sample=81 stored=876544 compressed=17892 pool=24576
+MCSTAT sample=82 stored=929792 compressed=19068 pool=24576
+MCSTAT sample=83 stored=1003520 compressed=20496 pool=24576
+MCSTAT sample=84 stored=1048576 compressed=21504 pool=24576
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+MCSTAT sample=105 stored=1040384 compressed=21336 pool=24576
+MCSTAT sample=106 stored=991232 compressed=20328 pool=24576
+MCSTAT sample=107 stored=921600 compressed=18900 pool=24576
+MCSTAT sample=108 stored=876544 compressed=17976 pool=24576
+MCSTAT sample=109 stored=827392 compressed=16884 pool=24576
+MCSTAT sample=110 stored=786432 compressed=16128 pool=24576
+MCSTAT sample=111 stored=741376 compressed=15204 pool=24576
+MCSTAT sample=112 stored=708608 compressed=14532 pool=24576
+MCSTAT sample=113 stored=655360 compressed=13440 pool=24576
+MCSTAT sample=114 stored=606208 compressed=12432 pool=24576
+MCSTAT sample=115 stored=577536 compressed=11844 pool=24576
+MCSTAT sample=116 stored=532480 compressed=10920 pool=24576
+MCSTAT sample=117 stored=520192 compressed=10668 pool=12288
+MCSTAT sample=118 stored=475136 compressed=9744 pool=12288
+MCSTAT sample=119 stored=430080 compressed=8820 pool=12288
+MCSTAT sample=120 stored=385024 compressed=7896 pool=12288
+MCSTAT sample=121 stored=319488 compressed=6552 pool=12288
+MCSTAT sample=122 stored=262144 compressed=5376 pool=12288
+MCSTAT sample=123 stored=245760 compressed=4956 pool=12288
+MCSTAT sample=124 stored=200704 compressed=4116 pool=12288
+MCSTAT sample=125 stored=159744 compressed=3276 pool=12288
+MCSTAT sample=126 stored=110592 compressed=2268 pool=12288
+MCSTAT sample=127 stored=65536 compressed=1344 pool=12288
+MCSTAT sample=128 stored=24576 compressed=504 pool=12288
+ok 2 PAGEOUT/refault data integrity (all bytes)
+MCSTAT sample=129 stored=0 compressed=0 pool=0
+ok 3 refault pagemap: all pages present, not swapped
+MCSTAT sample=165 stored=4096 compressed=0 pool=0
+MCSTAT sample=176 stored=0 compressed=0 pool=0
+MCSTAT sample=178 stored=4096 compressed=0 pool=0
+MCSTAT sample=179 stored=0 compressed=0 pool=0
+MCSTAT sample=180 stored=4096 compressed=0 pool=0
+MCSTAT sample=184 stored=0 compressed=0 pool=0
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[    5.429945][   T61] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=1/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[    6.165853][   T63] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=2/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[    6.880378][   T65] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=3/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[    7.589543][   T67] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=4/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[    8.352495][   T69] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=5/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[    9.097303][   T71] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=6/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[    9.874367][   T73] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=7/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[   10.674369][   T75] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=8/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[   11.484075][   T77] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=9/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[   12.261375][   T79] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=10/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[   13.003160][   T81] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=11/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[   13.767079][   T83] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=12/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[   14.540197][   T85] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=13/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[   15.272932][   T87] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=14/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[   15.958570][   T89] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=15/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[   16.713448][   T91] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=16/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[   17.472183][   T93] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=17/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[   18.239936][   T95] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=18/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[   18.988053][   T97] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=19/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[   19.745494][   T99] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=20/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[   20.522627][  T101] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=21/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[   21.282485][  T103] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=22/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[   22.032570][  T105] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=23/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[   22.741270][  T107] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=24/25 raw wait status=0 exited=1 code=0
+TAP version 13
+1..8
+ok 1 PAGEOUT: 256 memcomp PTEs, 0 present
+ok 2 PAGEOUT/refault data integrity (all bytes)
+ok 3 refault pagemap: all pages present, not swapped
+ok 4 clean swap-cache eviction retains normal swap: rc=1 real=256 memcomp=0
+ok 5 dirty swap-cache rewrite enters memcomp: rc=1 memcomp=256 real=0 present=0
+ok 6 dirty swap-cache rewrite integrity (all bytes)
+[   23.446296][  T109] Adding 262140k swap on /dev/vda.  Priority:-2 extents:1 across:262140k 
+ok 7 swapoff with memcomp PTEs preserves data
+ok 8 restore selected swap and original priority
+# Totals: pass:8 fail:0 xfail:0 xpass:0 skip:0 error:0
+MCINIT iteration=25/25 raw wait status=0 exited=1 code=0
+MCINIT repetitions completed=25 requested=25
+MCSTAT summary samples=15000 nonzero=6617 transitions=4367 max_stored=1048576 max_compressed=21504 max_pool=24576
+MCINIT sampler finished raw status=0 exited=1 code=0
+MCINIT /sys/kernel/mm/memcomp/compressor:
+zstd
+MCINIT /sys/kernel/mm/memcomp/stat:
+0 0 0
+MCINIT /proc/meminfo:
+MemTotal:        2020476 kB
+MemFree:         1974792 kB
+MemAvailable:    1941676 kB
+Buffers:               4 kB
+Cached:             2792 kB
+SwapCached:            0 kB
+Active:             2880 kB
+Inactive:              4 kB
+Active(anon):       2880 kB
+Inactive(anon):        0 kB
+Active(file):          0 kB
+Inactive(file):        4 kB
+Unevictable:           0 kB
+Mlocked:               0 kB
+SwapTotal:        262140 kB
+SwapFree:         262140 kB
+Dirty:                 0 kB
+Writeback:             0 kB
+AnonPages:            88 kB
+Mapped:              588 kB
+Shmem:              2792 kB
+KReclaimable:       1340 kB
+Slab:              12360 kB
+SReclaimable:       1340 kB
+SUnreclaim:        11020 kB
+KernelStack:         944 kB
+ShadowCallStack:     244 kB
+PageTables:           64 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     1272376 kB
+Committed_AS:       3108 kB
+VmallocTotal:   257687552 kB
+VmallocUsed:       12116 kB
+VmallocChunk:          0 kB
+Percpu:              320 kB
+AnonHugePages:         0 kB
+ShmemHugePages:        0 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+CmaTotal:          16384 kB
+CmaFree:           13352 kB
+MCINIT end runtime harness
+[   24.913975][    T1] reboot: Power down
